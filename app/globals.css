@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --brand-red: #e53e3e;
+  --brand-navy: #0b162a;
+  --inicio-cream: #f8f7f0;
+  --inicio-orange: #e35e25;
+  --inicio-dark: #1a1612;
+  --renvia-red: #ff4d30;
+  --homeify-bg: #0b161e;
+  --homeify-lime: #ceff05;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-inicio-cream: var(--inicio-cream);
+  --color-inicio-orange: var(--inicio-orange);
+  --color-inicio-dark: var(--inicio-dark);
+  --font-sans: var(--font-t1), ui-serif, Georgia, serif;
+  --font-serif: var(--font-t1), ui-serif, Georgia, serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/*
+  Each theme uses ONE font family for body + headings.
+  Remap Tailwind font-sans / font-serif vars so existing classes stay consistent.
+*/
+.theme-t1 {
+  --font-sans: var(--font-t1), ui-serif, Georgia, serif;
+  --font-serif: var(--font-t1), ui-serif, Georgia, serif;
+  --font-dm-sans: var(--font-t1);
+  --font-lora: var(--font-t1);
+  font-family: var(--font-t1), Georgia, serif;
+}
+
+.theme-t2 {
+  --font-sans: var(--font-t2), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-t2), ui-sans-serif, system-ui, sans-serif;
+  --font-dm-sans: var(--font-t2);
+  --font-lora: var(--font-t2);
+  font-family: var(--font-t2), system-ui, sans-serif;
+}
+
+.theme-t3 {
+  --font-sans: var(--font-t3), ui-serif, Georgia, serif;
+  --font-serif: var(--font-t3), ui-serif, Georgia, serif;
+  --font-dm-sans: var(--font-t3);
+  --font-lora: var(--font-t3);
+  font-family: var(--font-t3), Georgia, serif;
+}
+
+.theme-t4 {
+  --font-sans: var(--font-t4), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-t4), ui-sans-serif, system-ui, sans-serif;
+  --font-dm-sans: var(--font-t4);
+  --font-lora: var(--font-t4);
+  font-family: var(--font-t4), system-ui, sans-serif;
+}
+
+.theme-t5 {
+  --font-sans: var(--font-t5), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-t5), ui-sans-serif, system-ui, sans-serif;
+  --font-dm-sans: var(--font-t5);
+  --font-lora: var(--font-t5);
+  font-family: var(--font-t5), system-ui, sans-serif;
+}
+
+.theme-t1 .font-sans,
+.theme-t1 .font-serif,
+.theme-t2 .font-sans,
+.theme-t2 .font-serif,
+.theme-t3 .font-sans,
+.theme-t3 .font-serif,
+.theme-t4 .font-sans,
+.theme-t4 .font-serif,
+.theme-t5 .font-sans,
+.theme-t5 .font-serif {
+  font-family: inherit;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes inicio-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes inicio-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes inicio-pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.55);
+    opacity: 0;
+  }
+}
+
+@keyframes inicio-kenburns {
+  0% {
+    background-position: 30% 40%;
+    transform: scale(1);
+  }
+  100% {
+    background-position: 70% 60%;
+    transform: scale(1.08);
+  }
+}
+
+.inicio-marquee {
+  animation: inicio-marquee 28s linear infinite;
+}
+
+.inicio-float {
+  animation: inicio-float 4s ease-in-out infinite;
+}
+
+.inicio-pulse-ring {
+  animation: inicio-pulse-ring 2s ease-out infinite;
+}
+
+.inicio-mask-text {
+  background-size: cover;
+  background-position: center;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: inicio-kenburns 18s ease-in-out infinite alternate;
+}
+
+@keyframes inicio-caret-blink {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.inicio-caret {
+  animation: inicio-caret-blink 0.7s step-end infinite;
+}
+
+.inicio-caret-blink {
+  animation: inicio-caret-blink 1s step-end infinite;
+}
+
+@keyframes homeify-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.homeify-spin {
+  animation: homeify-spin 12s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe,
+  .motion-safe * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .inicio-marquee,
+  .inicio-float,
+  .inicio-pulse-ring,
+  .inicio-mask-text,
+  .homeify-spin,
+  .inicio-caret,
+  .inicio-caret-blink {
+    animation: none !important;
+  }
+}
+
+

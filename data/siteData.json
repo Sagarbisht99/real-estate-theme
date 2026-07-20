@@ -1,0 +1,1394 @@
+{
+  "site": {
+    "name": "Snifty",
+    "tagline": "Find Your Dream Home",
+    "logoIcon": "home",
+    "description": "We help you find modern, safe and secure homes with trusted agents and exclusive listings worldwide.",
+    "copyright": "Copyright © 2024 Snifty. Designed By HiBootstrap."
+  },
+  "contact": {
+    "email": "hello@snifty.com",
+    "emailLabel": "Drop us a line",
+    "phone": "+0123-654-987",
+    "phoneLabel": "Make a call",
+    "phoneAlt": "+123-456-789",
+    "address": "123 Real Estate Avenue, New York, NY 10001",
+    "hours": "Mon - Fri: 9:00 AM - 6:00 PM"
+  },
+  "socials": [
+    { "name": "Facebook", "href": "#", "icon": "facebook" },
+    { "name": "Twitter", "href": "#", "icon": "twitter" },
+    { "name": "Instagram", "href": "#", "icon": "instagram" },
+    { "name": "YouTube", "href": "#", "icon": "youtube" },
+    { "name": "LinkedIn", "href": "#", "icon": "linkedin" }
+  ],
+  "topLinks": [
+    { "label": "Services", "href": "/services" },
+    { "label": "Solution Center", "href": "#" },
+    { "label": "English", "href": "#", "hasDropdown": true }
+  ],
+  "navigation": [
+    { "label": "Home", "href": "/", "hasDropdown": false },
+    { "label": "Pages", "href": "#", "hasDropdown": true },
+    { "label": "About Us", "href": "/about", "hasDropdown": false },
+    { "label": "Services", "href": "/services", "hasDropdown": true },
+    { "label": "Properties", "href": "/properties", "hasDropdown": true },
+    { "label": "Blog", "href": "/blog", "hasDropdown": false },
+    { "label": "Contact", "href": "/contact", "hasDropdown": false }
+  ],
+  "headerActions": [
+    { "label": "Account", "href": "#", "icon": "user" },
+    { "label": "New Properties", "href": "/properties", "icon": "plus" }
+  ],
+  "ctaQuote": {
+    "label": "Get A Quote",
+    "href": "/contact"
+  },
+  "hero": {
+    "badge": "Find A Modern, Safe & Secure Home",
+    "title": "Select Your Comfort Home From Our New Collection",
+    "subtitle": "Why Choose Us",
+    "altTitle": "We Offer Perfect Real Estate Services",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.",
+    "backgroundImage": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80",
+    "tabs": ["All", "For Buy", "For Sell", "For Rent"],
+    "search": {
+      "locationPlaceholder": "Type City Or Area",
+      "typeLabel": "Select Type",
+      "categoryLabel": "Select Category",
+      "buttonLabel": "Search",
+      "types": ["Apartment", "House", "Villa", "Office", "Town House"],
+      "categories": ["Residential", "Commercial", "Industrial", "Land"]
+    }
+  },
+  "featured": {
+    "eyebrow": "Featured Apartment For You",
+    "title": "Recommended Apartment For You",
+    "items": [
+      {
+        "id": 1,
+        "title": "Apartment With Furniture",
+        "price": "$12,000.00",
+        "bedrooms": 5,
+        "bathrooms": 2,
+        "sqft": 1800,
+        "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80"
+      },
+      {
+        "id": 2,
+        "title": "Modern Apartment",
+        "price": "$11,500.00",
+        "bedrooms": 4,
+        "bathrooms": 2,
+        "sqft": 1600,
+        "image": "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=800&q=80"
+      },
+      {
+        "id": 3,
+        "title": "Luxury Studio Flat",
+        "price": "$9,800.00",
+        "bedrooms": 3,
+        "bathrooms": 1,
+        "sqft": 1200,
+        "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80"
+      },
+      {
+        "id": 4,
+        "title": "City View Penthouse",
+        "price": "$18,000.00",
+        "bedrooms": 6,
+        "bathrooms": 3,
+        "sqft": 2400,
+        "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80"
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "eyebrow": "Why Choose Us",
+    "title": "We Offer Perfect Real Estate Services",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "backgroundImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80",
+    "items": [
+      {
+        "icon": "home",
+        "title": "Find Perfect Home",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor."
+      },
+      {
+        "icon": "agent",
+        "title": "Experience Agent",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor."
+      },
+      {
+        "icon": "buy",
+        "title": "Buy A Home",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor."
+      },
+      {
+        "icon": "sell",
+        "title": "Sell Your Property",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "What We Build",
+    "title": "Our Recent Projects On Real Estate Which We Done Successfully",
+    "stats": { "value": "129+", "label": "Projects Completed" },
+    "items": [
+      {
+        "id": 1,
+        "title": "Modern Apartment",
+        "location": "NEW YORK, USA",
+        "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=900&q=80"
+      },
+      {
+        "id": 2,
+        "title": "Villa And Resort",
+        "location": "AUSTRALIA",
+        "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=900&q=80"
+      },
+      {
+        "id": 3,
+        "title": "Elegant Villa",
+        "location": "CANADA",
+        "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80"
+      },
+      {
+        "id": 4,
+        "title": "City Center",
+        "location": "NEW ZEALAND",
+        "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&q=80"
+      }
+    ]
+  },
+  "ctaBanner": {
+    "title": "Find Your Dream Home. Make A Free Schedule, No Obligation Appointment",
+    "backgroundImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80",
+    "buttons": [
+      { "label": "Get A Full Quote", "href": "/contact", "variant": "primary", "icon": "quote" },
+      { "label": "Find An Agent", "href": "#team", "variant": "secondary", "icon": "user" }
+    ]
+  },
+  "services": {
+    "eyebrow": "What You Need",
+    "title": "We Provide Best Services From Us",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "items": [
+      {
+        "icon": "house",
+        "title": "Modern House",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt."
+      },
+      {
+        "icon": "apartment",
+        "title": "Apartment",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt."
+      },
+      {
+        "icon": "townhouse",
+        "title": "Town House",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt."
+      },
+      {
+        "icon": "luxury",
+        "title": "Luxury Home",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt."
+      }
+    ]
+  },
+  "neighborhoods": {
+    "eyebrow": "Find Properties",
+    "title": "Browse Our Neighborhood Exclusive Listing",
+    "stats": { "value": "15+", "label": "neighborhood countries" },
+    "items": [
+      {
+        "id": 1,
+        "city": "Wrocław",
+        "location": "Wrocław, Poland",
+        "propertyCount": 12,
+        "image": "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&q=80"
+      },
+      {
+        "id": 2,
+        "city": "Bangkok",
+        "location": "Bangkok, Thailand",
+        "propertyCount": 11,
+        "image": "https://images.unsplash.com/photo-1563492065599-3520f775eeed?w=800&q=80"
+      },
+      {
+        "id": 3,
+        "city": "Hong Kong",
+        "location": "Hong Kong, Hong Kong",
+        "propertyCount": 10,
+        "image": "https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=800&q=80"
+      },
+      {
+        "id": 4,
+        "city": "Palm Springs",
+        "location": "Palm Springs, CA, USA",
+        "propertyCount": 9,
+        "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cd7c?w=800&q=80"
+      },
+      {
+        "id": 5,
+        "city": "Miami Beach",
+        "location": "Miami Beach, FL, USA",
+        "propertyCount": 8,
+        "image": "https://images.unsplash.com/photo-1514214246283-d427a95c5d2f?w=800&q=80"
+      },
+      {
+        "id": 6,
+        "city": "Sydney",
+        "location": "Sydney, Australia",
+        "propertyCount": 7,
+        "image": "https://images.unsplash.com/photo-1506973030872-47d56bd0fc9e?w=800&q=80"
+      }
+    ]
+  },
+  "properties": {
+    "eyebrow": "New Properties",
+    "title": "Properties For Sell And Rent",
+    "items": [
+      {
+        "id": 1,
+        "title": "Sag Harbor Cottage",
+        "price": "From $12,000.00",
+        "priceAlt": "From $12,000.00/Month",
+        "address": "330 E 1st View Road, New York",
+        "location": "New York",
+        "status": "For Sell",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "sqft": 1300,
+        "garage": 3,
+        "rooms": 6,
+        "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80"
+      },
+      {
+        "id": 2,
+        "title": "Oceanfront Villa",
+        "price": "$11,000.00/Month",
+        "priceAlt": "From $11,000.00/Month",
+        "address": "88 Coastal Drive, Miami Beach",
+        "location": "Miami",
+        "status": "For Rent",
+        "bedrooms": 4,
+        "bathrooms": 3,
+        "sqft": 2100,
+        "garage": 2,
+        "rooms": 8,
+        "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=900&q=80"
+      },
+      {
+        "id": 3,
+        "title": "Downtown Loft",
+        "price": "From $9,500.00",
+        "priceAlt": "From $9,500.00/Month",
+        "address": "14 Market Street, New York",
+        "location": "New York",
+        "status": "For Sell",
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "sqft": 1100,
+        "garage": 1,
+        "rooms": 4,
+        "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=900&q=80"
+      },
+      {
+        "id": 4,
+        "title": "Hillside Retreat",
+        "price": "$15,200.00/Month",
+        "priceAlt": "From $15,200.00/Month",
+        "address": "72 Ridge Path, Los Angeles",
+        "location": "Los Angeles",
+        "status": "For Rent",
+        "bedrooms": 5,
+        "bathrooms": 4,
+        "sqft": 2800,
+        "garage": 3,
+        "rooms": 9,
+        "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900&q=80"
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "Meet Our Agent",
+    "title": "Our Expert Team Will Give You Best Support Always",
+    "stats": { "value": "54+", "label": "Experienced Agents" },
+    "items": [
+      {
+        "id": 1,
+        "name": "Martine Gaptil",
+        "role": "CEO And Founder",
+        "location": "New York",
+        "level": "Level 5",
+        "email": "info@snifty.com",
+        "phone": "+123 456 789",
+        "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Sarah Mitchell",
+        "role": "Senior Agent",
+        "location": "Spain",
+        "level": "Level 5",
+        "email": "sarah@snifty.com",
+        "phone": "+123 456 790",
+        "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      },
+      {
+        "id": 3,
+        "name": "James Al-Hassan",
+        "role": "Luxury Specialist",
+        "location": "Dubai",
+        "level": "Level 5",
+        "email": "james@snifty.com",
+        "phone": "+123 456 791",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80",
+        "social": {
+          "facebook": "#",
+          "twitter": "#",
+          "instagram": "#",
+          "youtube": "#"
+        }
+      }
+    ]
+  },
+  "partners": [
+    { "name": "Solit", "label": "Solit" },
+    { "name": "Constik", "label": "Constik" },
+    { "name": "Medi", "label": "Medi" },
+    { "name": "INVA", "label": "INVA" },
+    { "name": "PUFO", "label": "PUFO" },
+    { "name": "Jeel", "label": "Jeel" }
+  ],
+  "newsletter": {
+    "eyebrow": "Subscribe To Our Newsletter",
+    "title": "Sign Up For Newsletter And Get The Latest News And Updates.",
+    "placeholder": "Enter Your Email",
+    "buttonLabel": "Subscribe",
+    "backgroundImage": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1920&q=80",
+    "personImage": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80"
+  },
+  "footer": {
+    "about": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=200&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=200&q=80",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=200&q=80"
+    ],
+    "quickLinks": [
+      { "label": "About Us", "href": "/about" },
+      { "label": "Our Services", "href": "/services" },
+      { "label": "Properties", "href": "/properties" },
+      { "label": "Contact", "href": "/contact" },
+      { "label": "Blog", "href": "/blog" },
+      { "label": "Buy Home", "href": "#" },
+      { "label": "Sell Or Rent", "href": "#" },
+      { "label": "Apartments", "href": "#" }
+    ],
+    "popularSearch": [
+      { "label": "Apartment", "href": "#" },
+      { "label": "New Properties", "href": "#" },
+      { "label": "House", "href": "#" },
+      { "label": "Villa", "href": "#" },
+      { "label": "Office", "href": "#" }
+    ],
+    "blogPosts": [
+      {
+        "title": "Retail Banks Wake Up To Digital",
+        "date": "June 2024",
+        "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=200&q=80",
+        "href": "/blog"
+      },
+      {
+        "title": "Market Trends For Luxury Homes",
+        "date": "May 2024",
+        "image": "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=200&q=80",
+        "href": "/blog"
+      },
+      {
+        "title": "How To Choose The Right Agent",
+        "date": "April 2024",
+        "image": "https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=200&q=80",
+        "href": "/blog"
+      }
+    ]
+  },
+  "pages": {
+    "about": {
+      "eyebrow": "About Us",
+      "title": "We Help You Find The Perfect Place To Call Home",
+      "description": "Snifty is a modern real estate agency focused on trusted advice, exclusive listings, and a smooth buying or renting experience.",
+      "image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80",
+      "missionTitle": "Our Mission",
+      "mission": "To connect people with properties that match their lifestyle, budget, and long-term goals — with transparency at every step.",
+      "visionTitle": "Our Vision",
+      "vision": "To become the most trusted real estate partner for families and investors across neighborhoods worldwide.",
+      "stats": [
+        { "value": "129+", "label": "Projects Completed" },
+        { "value": "54+", "label": "Expert Agents" },
+        { "value": "15+", "label": "Countries" },
+        { "value": "2k+", "label": "Happy Clients" }
+      ],
+      "values": [
+        {
+          "title": "Trust First",
+          "description": "Clear communication and honest guidance on every listing and deal."
+        },
+        {
+          "title": "Local Expertise",
+          "description": "Agents who know neighborhoods, market trends, and community value."
+        },
+        {
+          "title": "End-To-End Support",
+          "description": "From first search to closing day, we stay with you throughout."
+        }
+      ]
+    },
+    "servicesPage": {
+      "eyebrow": "Our Services",
+      "title": "Complete Real Estate Services For Buyers And Sellers",
+      "description": "Whether you want to buy, sell, rent, or invest — our team delivers tailored support with professional care."
+    },
+    "propertiesPage": {
+      "eyebrow": "Listings",
+      "title": "Browse Properties For Sale And Rent",
+      "description": "Explore featured homes, apartments, and investment properties selected by our agents."
+    },
+    "contactPage": {
+      "eyebrow": "Get In Touch",
+      "title": "Contact Our Real Estate Team",
+      "description": "Have a question about a listing or need a free consultation? Send us a message and we will reply soon.",
+      "form": {
+        "name": "Your Name",
+        "email": "Your Email",
+        "phone": "Phone Number",
+        "subject": "Subject",
+        "message": "Your Message",
+        "submit": "Send Message"
+      }
+    },
+    "blogPage": {
+      "eyebrow": "Insights",
+      "title": "Latest News And Real Estate Tips",
+      "description": "Guides, market updates, and tips to help you make smarter property decisions.",
+      "posts": [
+        {
+          "id": 1,
+          "title": "Retail Banks Wake Up To Digital",
+          "excerpt": "How digital lending tools are changing the home financing journey for first-time buyers.",
+          "date": "June 12, 2024",
+          "category": "Finance",
+          "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=900&q=80",
+          "href": "/blog"
+        },
+        {
+          "id": 2,
+          "title": "Market Trends For Luxury Homes",
+          "excerpt": "What buyers are prioritizing in premium listings this year — from outdoor space to smart homes.",
+          "date": "May 28, 2024",
+          "category": "Market",
+          "image": "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=900&q=80",
+          "href": "/blog"
+        },
+        {
+          "id": 3,
+          "title": "How To Choose The Right Agent",
+          "excerpt": "A practical checklist for picking an agent who understands your goals and local market.",
+          "date": "April 15, 2024",
+          "category": "Guides",
+          "image": "https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=900&q=80",
+          "href": "/blog"
+        },
+        {
+          "id": 4,
+          "title": "Renting Vs Buying In 2024",
+          "excerpt": "Compare costs, flexibility, and long-term value before you make your next move.",
+          "date": "March 02, 2024",
+          "category": "Guides",
+          "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80",
+          "href": "/blog"
+        },
+        {
+          "id": 5,
+          "title": "Neighborhood Checklist For Families",
+          "excerpt": "Schools, parks, commute times, and safety — what to evaluate before you settle in.",
+          "date": "February 18, 2024",
+          "category": "Lifestyle",
+          "image": "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=900&q=80",
+          "href": "/blog"
+        },
+        {
+          "id": 6,
+          "title": "Staging Tips That Help Homes Sell Faster",
+          "excerpt": "Simple presentation upgrades that make listings stand out in competitive markets.",
+          "date": "January 09, 2024",
+          "category": "Selling",
+          "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900&q=80",
+          "href": "/blog"
+        }
+      ]
+    },
+    "errors": {
+      "notFound": {
+        "code": "404",
+        "title": "Page Not Found",
+        "description": "The page you are looking for does not exist or may have been moved.",
+        "cta": "Back To Home"
+      },
+      "conflict": {
+        "code": "409",
+        "title": "Request Conflict",
+        "description": "This request could not be completed because it conflicts with the current state of the resource.",
+        "cta": "Back To Home"
+      },
+      "server": {
+        "code": "500",
+        "title": "Something Went Wrong",
+        "description": "An unexpected error occurred. Please try again in a moment.",
+        "cta": "Try Again"
+      }
+    }
+  },
+  "inicio": {
+    "brand": {
+      "name": "Inicio",
+      "displayName": "INICIO.",
+      "tagline": "Modern Real Estate Platform"
+    },
+    "topBar": {
+      "queryLabel": "Any Query:",
+      "phone": "+99 123456 789",
+      "locationLabel": "Location:",
+      "location": "5th Street, 21st Floor, New York",
+      "hoursLabel": "Opening Hour:",
+      "hours": "Mon - Sat 8:00 AM - 6:00 PM"
+    },
+    "navigation": [
+      { "label": "Home", "href": "/", "hasDropdown": true },
+      { "label": "About", "href": "/about", "hasDropdown": false },
+      { "label": "Pages", "href": "#", "hasDropdown": true },
+      { "label": "Service", "href": "/services", "hasDropdown": true },
+      { "label": "Project", "href": "/properties", "hasDropdown": true },
+      { "label": "Blog", "href": "/blog", "hasDropdown": true }
+    ],
+    "cta": {
+      "label": "Get In Touch",
+      "href": "/contact"
+    },
+    "brandHero": {
+      "maskImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1600&q=80"
+    },
+    "smartCity": {
+      "title": "The First Major International Smart City Is Coming",
+      "description": "With a strong foundation built on trust, transparency and innovation we take pride in offering a diverse portfolio of residential to commercial and investment properties that cater to the unique needs of clients.",
+      "buttonLabel": "View Projects",
+      "buttonHref": "/properties",
+      "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80",
+      "backgroundText": "International Smart City is Coming."
+    },
+    "reviews": {
+      "count": "10k+",
+      "label": "Positive reviews",
+      "description": "More than 800k of our customer found their dream houses with Inicio.",
+      "avatars": [
+        "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80",
+        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
+        "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80"
+      ]
+    },
+    "partners": [
+      { "name": "Nextmove" },
+      { "name": "Proline" },
+      { "name": "Sitemark" },
+      { "name": "Penta" }
+    ],
+    "whoWeAre": {
+      "eyebrow": "WHO WE ARE",
+      "title": "Inicio Is A Modern Real Estate Platform Dedicated To Connecting People With Properties That Truly Fit Their Lifestyle Goals Searching For A Dream Home.",
+      "images": [
+        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+      ],
+      "stats": [
+        { "value": "18+", "label": "Years of experience" },
+        { "value": "49+", "label": "Completed Projects" },
+        { "value": "1B+", "label": "Total Projects Cost" },
+        { "value": "60+", "label": "Total Constructions" }
+      ]
+    },
+    "whatWeDo": {
+      "eyebrow": "What We Do",
+      "title": "Shaping The World Of Things To Come",
+      "description": "We take pride in creating thriving well managed communities where people love to live work and invest.",
+      "checklist": [
+        "Architecture Design Services",
+        "Luxury Apartment Services",
+        "Extra strong security Services"
+      ],
+      "image": "https://images.unsplash.com/photo-1477959858617-67f85b80a75d?w=900&q=80",
+      "services": [
+        {
+          "icon": "project",
+          "title": "Project Management",
+          "description": "Project management is the structured process of planning organizing and overseeing."
+        },
+        {
+          "icon": "development",
+          "title": "Real Estate Development",
+          "description": "Real estate development is the process of land or existing properties into valuable real estate."
+        },
+        {
+          "icon": "investment",
+          "title": "Investment Management",
+          "description": "Investment management is professional process of handling financial assets and portfolios."
+        },
+        {
+          "icon": "property",
+          "title": "Property Management",
+          "description": "Property management is professional oversight and operation of real estate assets."
+        }
+      ]
+    },
+    "marquee": {
+      "items": ["TRUSTED IN YOUR SUCCESS", "FLAWLESS PROJECTS", "SMART CITY LIVING", "PREMIUM DEVELOPMENTS"],
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80"
+    },
+    "different": {
+      "eyebrow": "WHAT MAKE US DIFFERENT",
+      "title": "Changing the way the world experiences property",
+      "items": [
+        {
+          "icon": "market",
+          "title": "Local Market Expertise",
+          "description": "Deep neighborhood knowledge and pricing insights that help you buy or sell with confidence."
+        },
+        {
+          "icon": "support",
+          "title": "Personalized Support",
+          "description": "Dedicated advisors who understand your goals and guide every step of the journey."
+        },
+        {
+          "icon": "network",
+          "title": "Network Professionals",
+          "description": "Access trusted partners across design, finance, legal and construction services."
+        }
+      ]
+    },
+    "videoBanner": {
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    },
+    "awards": {
+      "eyebrow": "WINNING AWARDS",
+      "title": "Merits we have earned in real estate service",
+      "items": [
+        {
+          "number": "01",
+          "title": "Golden Awards",
+          "description": "Recognized for outstanding excellence in premium residential development."
+        },
+        {
+          "number": "02",
+          "title": "National Awards",
+          "description": "Honored nationwide for innovation in smart community planning."
+        },
+        {
+          "number": "03",
+          "title": "Tiger Awards",
+          "description": "Celebrated for leadership in sustainable construction practices."
+        },
+        {
+          "number": "04",
+          "title": "BAM Awards",
+          "description": "Awarded for best architecture and modern living experiences."
+        }
+      ]
+    },
+    "recentProjects": {
+      "eyebrow": "Recent Project",
+      "title": "Expert Real Estate Services Tailored to Meet your Transforming Visions into Functional Spaces",
+      "description": "Our project methodology blends strategy design and delivery so every space becomes practical beautiful and future ready.",
+      "buttonLabel": "View All Projects",
+      "buttonHref": "/properties",
+      "checklist": [
+        "The group often oversees the entire lifecycle of real estate projects",
+        "Utilizing modern marketing strategies digital platforms",
+        "Collaborating with architects contractors legal advisors financiers"
+      ],
+      "items": [
+        {
+          "id": 1,
+          "location": "OKLAHOMA, USA",
+          "title": "Central Avenue Commerce Plaza",
+          "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1000&q=80"
+        },
+        {
+          "id": 2,
+          "location": "SOUTH CAROLINA, USA",
+          "title": "Emerald Heights Office Complex",
+          "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1000&q=80"
+        },
+        {
+          "id": 3,
+          "location": "WEST VIRGINIA, USA",
+          "title": "Harbor View Commerce Center",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80"
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Genuine Feedback From Our Trusted Clients",
+      "awardTitle": "Excellence in Real Estate Leadership and Property Innovation Award",
+      "items": [
+        {
+          "name": "Soifa Belly",
+          "role": "Happy Client",
+          "rating": 5,
+          "quote": "Inicio helped us find a home that matched our lifestyle perfectly. The team was professional transparent and supportive from the first call to closing day.",
+          "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80"
+        },
+        {
+          "name": "James Carter",
+          "role": "Investor",
+          "rating": 5,
+          "quote": "Outstanding project guidance and market insight. Their investment recommendations delivered clear value and a smooth acquisition process.",
+          "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80"
+        }
+      ]
+    },
+    "articles": {
+      "eyebrow": "ARTICLE & INSIGHTS",
+      "title": "Explore The Future Of Modern Real Estate",
+      "items": [
+        {
+          "id": 1,
+          "title": "Common Home Inspection Issues and How To Avoid Them",
+          "category": "Tips & Tricks",
+          "author": "Byadmin",
+          "comments": "05",
+          "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&q=80",
+          "href": "/blog"
+        },
+        {
+          "id": 2,
+          "title": "Smart City Living Trends Shaping Tomorrow Homes",
+          "category": "Tips & Tricks",
+          "author": "Byadmin",
+          "comments": "08",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80",
+          "href": "/blog"
+        },
+        {
+          "id": 3,
+          "title": "How To Choose The Right Neighborhood For Families",
+          "category": "Tips & Tricks",
+          "author": "Byadmin",
+          "comments": "12",
+          "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80",
+          "href": "/blog"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Get In Touch",
+      "title": "Let's Talk About Your real estate Project with our team",
+      "description": "Our team takes time to truly understand your needs and deliver expert insights with dedicated support.",
+      "address": "Discover St, New York, NY 10012, USA",
+      "email": "helpinicio@gmail.com",
+      "phone": "+(84) 4 1800 33555",
+      "hours": "Mon-Fri: 8.00 am - 9.00 pm",
+      "formTitle": "Send us a Messages",
+      "formSubtitle": "Have questions about buying selling or investing? We are here to help.",
+      "submitLabel": "Send Message"
+    },
+    "footer": {
+      "newsletterText": "Don't miss out on important updates subscribe to our newsletter for fresh listings",
+      "emailPlaceholder": "Your Email",
+      "termsLabel": "I agree to the Terms & Condition",
+      "servicesTitle": "Our Services",
+      "services": [
+        { "label": "Real Estate Development", "href": "/services" },
+        { "label": "Project Management", "href": "/services" },
+        { "label": "Investment & Capital", "href": "/services" },
+        { "label": "Construction Management", "href": "/services" },
+        { "label": "Architecture & Design", "href": "/services" }
+      ],
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        { "label": "About us", "href": "/about" },
+        { "label": "Our Testimonial", "href": "/#testimonials" },
+        { "label": "Complete Projects", "href": "/properties" },
+        { "label": "Pricing Plan", "href": "/services" },
+        { "label": "latest news & blog", "href": "/blog" }
+      ],
+      "contactTitle": "Get In Touch"
+    }
+  },
+  "renvia": {
+    "brand": {
+      "name": "Renvia",
+      "tagline": "REAL ESTATE COMPANY"
+    },
+    "navigation": [
+      { "label": "Home", "href": "/", "hasDropdown": true },
+      { "label": "About", "href": "/about", "hasDropdown": false },
+      { "label": "Services", "href": "/services", "hasDropdown": true },
+      { "label": "Projects", "href": "/properties", "hasDropdown": true },
+      { "label": "Pages", "href": "#", "hasDropdown": true },
+      { "label": "Blog", "href": "/blog", "hasDropdown": true },
+      { "label": "Contact", "href": "/contact", "hasDropdown": false }
+    ],
+    "cta": {
+      "label": "Get Started",
+      "href": "/contact"
+    },
+    "hero": {
+      "eyebrow": "REHOMES HOUSING DEVELOPMENT",
+      "title": "Using greatness to shape the future",
+      "description": "We are a top 25 builder and developer fully invested in our customers' success and improving the communities we serve.",
+      "backgroundImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80",
+      "slides": 3
+    },
+    "about": {
+      "eyebrow": "ABOUT US —",
+      "title": "Your Reliable Source for Outstanding Real Estate",
+      "description": "With decades of experience across residential and commercial markets, we help clients discover properties and developments that deliver lasting value.",
+      "images": [
+        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+      ],
+      "experienceYears": "25",
+      "experienceLabel": "YEARS OF EXPERIENCE",
+      "rating": "4.9",
+      "ratingText": "2k+ satisfied customers",
+      "avatars": [
+        "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80",
+        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
+        "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80",
+        "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80"
+      ],
+      "features": [
+        { "icon": "portfolio", "title": "Extensive Property Portfolio" },
+        { "icon": "experts", "title": "Experienced Real Estate Experts" }
+      ],
+      "highlights": [
+        "Expertise in residential & commercial properties.",
+        "A growing community of happy families."
+      ],
+      "summary": "We specialize in delivering strategic guidance, project development support,",
+      "buttonLabel": "Know More",
+      "buttonHref": "/about"
+    },
+    "offer": {
+      "eyebrow": "WHAT WE OFFER",
+      "title": "We Develop Excellent Real Estate And Infrastructural Projects.",
+      "items": [
+        {
+          "title": "Real Estate Development",
+          "description": "we are more than just real estate advisors we are long-term partners in your property",
+          "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=80",
+          "href": "/services"
+        },
+        {
+          "title": "Construction Management",
+          "description": "we are more than just real estate advisors we are long-term partners in your property",
+          "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&q=80",
+          "href": "/services"
+        },
+        {
+          "title": "Architecture & Design",
+          "description": "we are more than just real estate advisors we are long-term partners in your property",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=80",
+          "href": "/services"
+        },
+        {
+          "title": "Project Management",
+          "description": "we are more than just real estate advisors we are long-term partners in your property",
+          "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700&q=80",
+          "href": "/services"
+        }
+      ]
+    },
+    "selectedProjects": {
+      "eyebrow": "SELECTED PROJECT",
+      "title": "Examine Our Most Recent Project.",
+      "description": "we are more than just real estate advisors we are long term partners in your property journey",
+      "buttonLabel": "View All Project",
+      "buttonHref": "/properties",
+      "items": [
+        {
+          "location": "Phoenix, AZ",
+          "category": "Apartment",
+          "title": "Luxury Apartment",
+          "description": "We stand for more than just property we represent transparency, innovation, and a client first approach.",
+          "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80"
+        },
+        {
+          "location": "Hollywood, Florida",
+          "category": "Apartment",
+          "title": "Business Center",
+          "description": "We stand for more than just property we represent transparency, innovation, and a client first approach.",
+          "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+        },
+        {
+          "location": "New York, NY",
+          "category": "Apartment",
+          "title": "Office Building",
+          "description": "We stand for more than just property we represent transparency, innovation, and a client first approach.",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
+        },
+        {
+          "location": "Eden Estate",
+          "category": "Villa",
+          "title": "Eden Estate",
+          "description": "We stand for more than just property we represent transparency, innovation, and a client first approach.",
+          "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80"
+        }
+      ]
+    },
+    "video": {
+      "image": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1600&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    },
+    "coreFeatures": {
+      "eyebrow": "CORE FEATURES",
+      "title": "A true collaborator in all facets of growth",
+      "description": "we are more than just real estate advisors we are long term partners in your property journey. With decades of experience",
+      "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=1000&q=80",
+      "stats": [
+        { "value": "24+", "label": "offices worldwide" },
+        { "value": "0.4k+", "label": "projects completed" },
+        { "value": "29%", "label": "annual growth" }
+      ],
+      "buttonLabel": "Learn More",
+      "buttonHref": "/about",
+      "points": [
+        "Luxurious interior design and amenities",
+        "Private balconies with stunning views"
+      ],
+      "ticker": "offices worldwide",
+      "strengths": [
+        {
+          "icon": "shield",
+          "title": "Data Driven Strategy",
+          "description": "Our goal is zero incidents and our lost time frequency rate is industry leading."
+        },
+        {
+          "icon": "dollar",
+          "title": "Dedicated Client Support",
+          "description": "Our goal is zero incidents and our lost time frequency rate is industry leading."
+        },
+        {
+          "icon": "percent",
+          "title": "Compliance Expertise",
+          "description": "Our goal is zero incidents and our lost time frequency rate is industry leading."
+        },
+        {
+          "icon": "lock",
+          "title": "Future Ready Thinking",
+          "description": "Our goal is zero incidents and our lost time frequency rate is industry leading."
+        }
+      ]
+    },
+    "testimonial": {
+      "eyebrow": "TESTIMONIAL",
+      "title": "Trusted by thousand of people & companies",
+      "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=900&q=80",
+      "items": [
+        {
+          "quote": "IT companies stay abreast of emerging technologies and industry trends to remain competitive and provide innovative solutions to their clients.",
+          "name": "David Ade Smith",
+          "role": "Business Student",
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80"
+        },
+        {
+          "quote": "Renvia guided our investment with clarity and care. Their team delivered a seamless experience from first consultation to final handover.",
+          "name": "Sarah Mitchell",
+          "role": "Home Buyer",
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&q=80"
+        }
+      ],
+      "stat": "560",
+      "statLabel": "Professional and Experienced staff ready to help you"
+    },
+    "team": {
+      "title": "Worldwide executive leadership",
+      "items": [
+        {
+          "name": "Brooklyn Simmons",
+          "role": "President of Sales",
+          "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=500&q=80"
+        },
+        {
+          "name": "Leslie Alexander",
+          "role": "Marketing Director",
+          "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&q=80"
+        },
+        {
+          "name": "Robert Fox",
+          "role": "Project Lead",
+          "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=500&q=80"
+        },
+        {
+          "name": "Jenny Wilson",
+          "role": "Design Head",
+          "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=500&q=80"
+        }
+      ]
+    },
+    "awards": {
+      "title": "Company Awards Achievements",
+      "description": "We stand for more than just property we represent Real est transparency, innovation, and a client first approach that puts your success at the center.",
+      "items": [
+        {
+          "title": "Real Estate Super brand",
+          "description": "We stand for more than just property we represent Real est transparency, innovation, and a client first approach that puts your success at the center.",
+          "year": "2022"
+        },
+        {
+          "title": "Innovative Design Studio",
+          "description": "We stand for more than just property we represent Real est transparency, innovation, and a client first approach that puts your success at the center.",
+          "year": "2023"
+        },
+        {
+          "title": "Best Real Estate Consultant",
+          "description": "We stand for more than just property we represent Real est transparency, innovation, and a client first approach that puts your success at the center.",
+          "year": "2024"
+        }
+      ]
+    },
+    "news": {
+      "eyebrow": "OUR LATEST BLOG",
+      "title": "Latest News Update & Articles",
+      "items": [
+        {
+          "category": "Company insights",
+          "title": "Signet Breaks Ground on Foundry Lofts in Midtown Cleveland",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+          "href": "/blog"
+        },
+        {
+          "category": "Company insights",
+          "title": "How Smart City Planning Is Reshaping Urban Living",
+          "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+          "href": "/blog"
+        },
+        {
+          "category": "Company insights",
+          "title": "Interior Trends That Increase Property Value in 2025",
+          "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
+          "href": "/blog"
+        }
+      ]
+    },
+    "footer": {
+      "ctaTitle": "Let's Get Started on Your Project?",
+      "ctaText": "Let's talk to us, share your dream project and we will transform it into reality.",
+      "ctaButton": "Get In Touch",
+      "about": "Renvia is a modern real estate company focused on trusted development, transparent advice, and lasting community impact.",
+      "quickLinks": [
+        { "label": "About Us", "href": "/about" },
+        { "label": "Why Choose Us", "href": "/about" },
+        { "label": "Our Team", "href": "/#team" },
+        { "label": "Solutions", "href": "/services" },
+        { "label": "Contact", "href": "/contact" }
+      ],
+      "services": [
+        { "label": "Our Project", "href": "/properties" },
+        { "label": "News & Updates", "href": "/blog" },
+        { "label": "Terms & Conditions", "href": "#" },
+        { "label": "Support Centre", "href": "/contact" },
+        { "label": "Contact", "href": "/contact" }
+      ],
+      "newsletterText": "Subscribe to Our Newsletter. Regular inspection and feedback mechanisms.",
+      "emailPlaceholder": "Enter your email",
+      "copyright": "©All Copyright 2025 by Renvia",
+      "bottomLinks": [
+        { "label": "Terms & Conditions", "href": "#" },
+        { "label": "Privacy Policy", "href": "#" }
+      ]
+    }
+  },
+  "homeify": {
+    "brand": {
+      "name": "HOMEIFY",
+      "phone": "(123) 777 - 5643"
+    },
+    "navigation": [
+      { "label": "Home", "href": "/", "hasDropdown": false },
+      { "label": "Property", "href": "/properties", "hasDropdown": true },
+      { "label": "Pages", "href": "#", "hasDropdown": true },
+      { "label": "Blog", "href": "/blog", "hasDropdown": false },
+      { "label": "Contact", "href": "/contact", "hasDropdown": false }
+    ],
+    "cta": {
+      "label": "MAKE AN APPOINTMENT",
+      "href": "/contact"
+    },
+    "hero": {
+      "title": "LUXURY LIVING WITH A MODERN TOUCH",
+      "highlight": "MODERN TOUCH",
+      "description": "Experience refined architecture, premium interiors, and thoughtfully designed spaces crafted for modern living.",
+      "buttonLabel": "SCHEDULE A VISIT",
+      "buttonHref": "/contact",
+      "backgroundImage": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    },
+    "amenities": [
+      { "icon": "smart", "title": "Smart Home System", "featured": false },
+      { "icon": "solar", "title": "Solar Energy Panels", "featured": false },
+      { "icon": "ac", "title": "Central Air Conditioning", "featured": true },
+      { "icon": "security", "title": "Home Security System", "featured": false },
+      { "icon": "price", "title": "Reasonable Price", "featured": false }
+    ],
+    "living": {
+      "title": "Living Quarters & Splendid Suite Sanctuaries.",
+      "buttonLabel": "ALL PROPERTIES",
+      "buttonHref": "/properties"
+    },
+    "featuredProperties": [
+      {
+        "title": "City Loft Suite",
+        "meta": "2 Night / 2 adults 1 Children",
+        "price": "From $499",
+        "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=900&q=80"
+      },
+      {
+        "title": "Sea View Property",
+        "meta": "2 Night / 2 adults 1 Children",
+        "price": "From $599",
+        "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80"
+      },
+      {
+        "title": "Garden Studio",
+        "meta": "3 Night / 2 adults",
+        "price": "From $450",
+        "image": "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=900&q=80"
+      },
+      {
+        "title": "Sunset Villa Room",
+        "meta": "2 Night / 3 adults",
+        "price": "From $720",
+        "image": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=900&q=80"
+      }
+    ],
+    "apartmentPlan": {
+      "title": "Apartment Plan",
+      "rooms": [
+        {
+          "name": "Living Room",
+          "description": "A spacious living room designed for comfort and conversation, featuring natural light, refined finishes, and flexible seating arrangements for everyday luxury.",
+          "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000&q=80"
+        },
+        {
+          "name": "Dinning Room",
+          "description": "An elegant dining space with contemporary furnishings and warm ambient lighting, perfect for hosting family dinners and intimate gatherings.",
+          "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1000&q=80"
+        },
+        {
+          "name": "Kitchen",
+          "description": "A modern kitchen equipped with premium appliances, ample storage, and a clean layout that balances style with everyday practicality.",
+          "image": "https://images.unsplash.com/photo-1556912173-46c336c7fd55?w=1000&q=80"
+        },
+        {
+          "name": "Master Bedroom",
+          "description": "A serene master bedroom suite with soft textures, large windows, and carefully layered lighting for restful nights and calm mornings.",
+          "image": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1000&q=80"
+        },
+        {
+          "name": "Bathroom",
+          "description": "A spa-inspired bathroom featuring elegant fixtures, clean lines, and a refreshing atmosphere designed for daily comfort.",
+          "image": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=1000&q=80"
+        }
+      ]
+    },
+    "gallery": [
+      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=800&q=80",
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&q=80"
+    ],
+    "media": {
+      "mainImage": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=80",
+      "thumbnails": [
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=400&q=80",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&q=80",
+        "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=400&q=80"
+      ],
+      "videoPoster": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    },
+    "testimonials": {
+      "title": "Customer Testimonials",
+      "items": [
+        {
+          "name": "Marvin McKinney",
+          "role": "Happy Customer",
+          "quote": "HOMEIFY helped us find a refined home that matches our lifestyle. The team was attentive, transparent, and delivered a smooth experience from viewing to closing.",
+          "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80"
+        },
+        {
+          "name": "Courtney Henry",
+          "role": "Happy Customer",
+          "quote": "From the first tour to the final paperwork, everything felt premium and professional. We love the design details and the neighborhood amenities.",
+          "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80"
+        },
+        {
+          "name": "Robert Fox",
+          "role": "Investor",
+          "quote": "Clear communication and excellent property options. HOMEIFY made investing in residential property simple and confident.",
+          "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Let's talk with us!",
+      "description": "Have a question about a listing or want a private tour? Reach out and our advisors will guide you with clear next steps.",
+      "phoneLabel": "Call us",
+      "phone": "(+234) 854-328-2548",
+      "emailLabel": "Email Us",
+      "email": "example@gmail.com",
+      "formTitle": "Get In Our Touch",
+      "buttonLabel": "SEND A MESSAGE",
+      "backgroundImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80"
+    },
+    "highlights": {
+      "title": "Highlights Nearby",
+      "items": [
+        {
+          "title": "School",
+          "distance": "15 miles",
+          "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=700&q=80"
+        },
+        {
+          "title": "Air - Port",
+          "distance": "15 miles",
+          "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=700&q=80"
+        },
+        {
+          "title": "Shopping Mall",
+          "distance": "12 miles",
+          "image": "https://images.unsplash.com/photo-1519567241046-7f570a5a8e7a?w=700&q=80"
+        },
+        {
+          "title": "Temple",
+          "distance": "15 miles",
+          "image": "https://images.unsplash.com/photo-1548013146-72479768bada?w=700&q=80"
+        }
+      ]
+    },
+    "videoCta": {
+      "title": "Safeguarding Your Life, Property, and Future",
+      "backgroundImage": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1600&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    },
+    "faq": {
+      "title": "Have questions in your mind?",
+      "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&q=80",
+      "ctaLabel": "Still have questions?",
+      "ctaPhone": "+(123) 456 7890 00",
+      "items": [
+        {
+          "question": "What types of clients do you work with?",
+          "answer": "We work with first-time buyers, families, investors, and relocating professionals looking for premium residential properties."
+        },
+        {
+          "question": "Do you only offer services during tax season?",
+          "answer": "No. Our advisory and property services are available year-round to support buying, renting, and long-term ownership."
+        },
+        {
+          "question": "Can you help reduce my tax liability legally?",
+          "answer": "We partner with trusted finance specialists who can advise on legal strategies aligned with your property goals."
+        },
+        {
+          "question": "Do you handle both personal and business taxes?",
+          "answer": "Our network includes specialists for personal and business needs so your property plans stay financially clear."
+        },
+        {
+          "question": "What documents should I bring to my first consultation?",
+          "answer": "Bring identification, budget range, preferred locations, and any financing pre-approval documents if available."
+        },
+        {
+          "question": "Don't miss the opportunity take control your finances",
+          "answer": "Schedule a consultation and we will map a clear plan for selecting, financing, and securing the right property."
+        }
+      ]
+    },
+    "stats": {
+      "backgroundImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80",
+      "items": [
+        { "value": "5k+", "label": "Projects completed" },
+        { "value": "2k+", "label": "Global customers" },
+        { "value": "14+", "label": "Years of experience" },
+        { "value": "68+", "label": "Team engineers" }
+      ]
+    },
+    "news": {
+      "eyebrow": "NEWS & EVENTS",
+      "title": "News & events happening near you",
+      "items": [
+        {
+          "day": "25",
+          "month": "March",
+          "author": "Admin",
+          "comments": "3",
+          "title": "We Handle Every Property Matter With Legal Precision Owner Care",
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1000&q=80"
+        },
+        {
+          "day": "27",
+          "month": "March",
+          "author": "Admin",
+          "comments": "3",
+          "title": "Luxury Furnished Serviced Apartments",
+          "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80"
+        },
+        {
+          "day": "15",
+          "month": "March",
+          "author": "Admin",
+          "comments": "5",
+          "title": "Design Trends Shaping Modern Homes",
+          "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80"
+        }
+      ]
+    },
+    "footer": {
+      "about": "There are many variations passages but the alteration in some.",
+      "quickLinks": [
+        { "label": "Home", "href": "/" },
+        { "label": "Pages", "href": "#" },
+        { "label": "About", "href": "/about" },
+        { "label": "Shop", "href": "/properties" },
+        { "label": "Contact", "href": "/contact" }
+      ],
+      "supportLinks": [
+        { "label": "Style guide", "href": "#" },
+        { "label": "License", "href": "#" },
+        { "label": "Changelog", "href": "#" },
+        { "label": "404 Error", "href": "/not-found-demo" },
+        { "label": "Privacy", "href": "#" }
+      ],
+      "address": "16958 CA-58, Mojave, CA 93501 United States",
+      "phone": "(123) 587 - 789 - 258",
+      "watermark": "PROPERTY"
+    }
+  }
+}
