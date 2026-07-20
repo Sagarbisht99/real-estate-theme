@@ -1,7 +1,6 @@
-import { Suspense, type ComponentType, type ReactNode } from "react";
+import type { ComponentType, ReactNode } from "react";
 import type { SiteData, ThemeId } from "@/lib/types";
 import { themeShellClass } from "@/lib/theme";
-import ThemeSwitcher from "@/components/ThemeSwitcher";
 import PageBanner from "@/components/pages/PageBanner";
 import Header1 from "@/themes/template-1/Header";
 import Footer1 from "@/themes/template-1/Footer";
@@ -55,9 +54,6 @@ export default function PageShell({
       {showBanner && <PageBanner theme={theme} title={title} eyebrow={eyebrow} />}
       <main>{children}</main>
       <Footer data={data} />
-      <Suspense fallback={null}>
-        <ThemeSwitcher />
-      </Suspense>
     </div>
   );
 }

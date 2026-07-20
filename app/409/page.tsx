@@ -1,8 +1,6 @@
-import { Suspense } from "react";
 import { siteData } from "@/lib/data";
 import { resolveTheme, themeShellClass } from "@/lib/theme";
 import ErrorContent from "@/components/pages/ErrorContent";
-import ThemeSwitcher from "@/components/ThemeSwitcher";
 import Header1 from "@/themes/template-1/Header";
 import Footer1 from "@/themes/template-1/Footer";
 import Header2 from "@/themes/template-2/Header";
@@ -38,9 +36,6 @@ export default async function ConflictPage({ searchParams }: Props) {
       <Header data={siteData} />
       <ErrorContent theme={theme} info={info} />
       <Footer data={siteData} />
-      <Suspense fallback={null}>
-        <ThemeSwitcher />
-      </Suspense>
     </div>
   );
 }

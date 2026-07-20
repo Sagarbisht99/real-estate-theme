@@ -1,4 +1,3 @@
-import { Suspense } from "react";
 import { siteData } from "@/lib/data";
 import { resolveTheme } from "@/lib/theme";
 import type { ThemeId } from "@/lib/types";
@@ -7,7 +6,6 @@ import Template2 from "@/themes/template-2";
 import Template3 from "@/themes/template-3";
 import Template4 from "@/themes/template-4";
 import Template5 from "@/themes/template-5";
-import ThemeSwitcher from "@/components/ThemeSwitcher";
 
 const templates = {
   "template-1": Template1,
@@ -29,9 +27,6 @@ export default async function Home({ searchParams }: Props) {
   return (
     <div id="top">
       <ActiveTemplate data={siteData} />
-      <Suspense fallback={null}>
-        <ThemeSwitcher />
-      </Suspense>
     </div>
   );
 }
