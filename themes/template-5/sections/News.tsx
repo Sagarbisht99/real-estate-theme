@@ -10,7 +10,7 @@ export default function News({ data }: { data: SiteData }) {
   const [featured, ...rest] = news.items;
 
   return (
-    <section className="bg-[#0b161e] px-4 py-20 md:px-6">
+    <section className="bg-[#0b161e] px-4 py-12 md:px-6 md:py-16">
       <div className="mx-auto max-w-7xl">
         <FadeUp className="mb-10">
           <span className="inline-block rounded-full border border-white/25 px-4 py-1 text-xs font-semibold uppercase tracking-wide text-white/80">

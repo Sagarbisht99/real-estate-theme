@@ -8,47 +8,58 @@ export default function WhyChooseUs({ data }: { data: SiteData }) {
   const { whyChooseUs } = data;
 
   return (
-    <section className="bg-white py-12 sm:py-16 md:py-24">
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start lg:gap-16">
-        <RevealUp className="lg:sticky lg:top-28">
-          <div className="relative aspect-[5/4] overflow-hidden rounded-2xl sm:aspect-[4/5]">
-            <Image
-              src={whyChooseUs.backgroundImage}
-              alt=""
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 40vw"
-            />
-            <div className="absolute inset-0 bg-[#0b162a]/45" />
-            <div className="absolute inset-x-0 bottom-0 p-5 text-white sm:p-6 md:p-8">
-              <p className="text-sm font-semibold text-red-400">{whyChooseUs.eyebrow}</p>
-              <h2 className="mt-2 font-serif text-2xl font-bold sm:text-3xl md:text-4xl">
-                {whyChooseUs.title}
-              </h2>
-              <p className="mt-3 text-sm leading-relaxed text-white/80">{whyChooseUs.description}</p>
-            </div>
-          </div>
+    <section className="bg-white py-16 md:py-24">
+      <div className="mx-auto max-w-7xl px-4">
+        {/* Added Section Heading */}
+        <RevealUp className="mb-12 max-w-2xl">
+          <p className="mb-2 text-sm font-semibold text-red-600 uppercase tracking-widest">{whyChooseUs.eyebrow}</p>
+          <h2 className="font-serif text-3xl font-bold text-slate-900 md:text-5xl">
+            {whyChooseUs.title}
+          </h2>
+          <p className="mt-4 text-sm leading-relaxed text-slate-500 md:text-base">
+            {whyChooseUs.description}
+          </p>
         </RevealUp>
 
-        <Stagger className="space-y-0">
-          {whyChooseUs.items.map((item, i) => (
-            <StaggerItem key={item.title}>
-              <div className="grid grid-cols-[auto_1fr] gap-4 border-b border-slate-200 py-5 sm:gap-5 sm:py-7 md:gap-8 md:py-8">
-                <span className="font-serif text-2xl font-bold text-red-600 sm:text-3xl md:text-4xl">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <div>
-                  <h3 className="font-serif text-lg font-bold text-slate-900 sm:text-xl md:text-2xl">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 max-w-md text-sm leading-relaxed text-slate-500 md:text-base">
-                    {item.description}
-                  </p>
-                </div>
+        <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start lg:gap-16">
+          <RevealUp className="lg:sticky lg:top-28">
+            <div className="relative aspect-5/4 overflow-hidden rounded-2xl shadow-2xl sm:aspect-4/5">
+              <Image
+                src={whyChooseUs.backgroundImage}
+                alt=""
+                fill
+                className="object-cover transition-transform duration-700 hover:scale-105"
+                sizes="(max-width: 1024px) 100vw, 40vw"
+              />
+              <div className="absolute inset-0 bg-linear-to-t from-[#0b162a]/80 via-transparent to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 p-6 text-white md:p-10">
+                <p className="text-xl font-serif font-medium leading-relaxed italic opacity-90">
+                  &ldquo;Expert guidance tailored to your journey.&rdquo;
+                </p>
               </div>
-            </StaggerItem>
-          ))}
-        </Stagger>
+            </div>
+          </RevealUp>
+
+          <Stagger className="space-y-0">
+            {whyChooseUs.items.map((item, i) => (
+              <StaggerItem key={item.title}>
+                <div className="group grid grid-cols-[auto_1fr] gap-6 border-b border-slate-100 py-6 transition-all hover:bg-slate-50/50 sm:gap-8 sm:py-10 md:px-6">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-red-50 font-serif text-xl font-bold text-red-600 transition-colors group-hover:bg-red-600 group-hover:text-white sm:h-14 sm:w-14 sm:text-2xl">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <div>
+                    <h3 className="font-serif text-xl font-bold text-slate-900 sm:text-2xl transition-colors group-hover:text-red-600">
+                      {item.title}
+                    </h3>
+                    <p className="mt-3 max-w-md text-sm leading-relaxed text-slate-500 md:text-base">
+                      {item.description}
+                    </p>
+                  </div>
+                </div>
+              </StaggerItem>
+            ))}
+          </Stagger>
+        </div>
       </div>
     </section>
   );

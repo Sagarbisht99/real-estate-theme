@@ -9,7 +9,7 @@ export default function ContactBand({ data }: { data: SiteData }) {
   const { contact } = data.homeify;
 
   return (
-    <section className="relative overflow-hidden px-4 py-20 md:px-6">
+    <section className="relative overflow-hidden px-4 py-12 md:px-6 md:py-16">
       <Image src={contact.backgroundImage} alt="" fill className="object-cover" sizes="100vw" />
       <div className="absolute inset-0 bg-[#0b161e]/80" />
 

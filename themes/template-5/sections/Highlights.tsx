@@ -8,7 +8,7 @@ export default function Highlights({ data }: { data: SiteData }) {
   const { highlights } = data.homeify;
 
   return (
-    <section className="bg-[#0b161e] px-4 py-20 md:px-6">
+    <section className="bg-[#0b161e] px-4 py-12 md:px-6 md:py-16">
       <div className="mx-auto max-w-7xl">
         <WriteFromX
           as="h2"

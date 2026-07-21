@@ -5,7 +5,7 @@ import Hero from "@/themes/template-5/sections/Hero";
 import Amenities from "@/themes/template-5/sections/Amenities";
 import FeaturedProperties from "@/themes/template-5/sections/FeaturedProperties";
 import ApartmentPlan from "@/themes/template-5/sections/ApartmentPlan";
-import Gallery from "@/themes/template-5/sections/Gallery";
+import DesignShowcase from "@/themes/template-5/sections/DesignShowcase";
 import MediaSplit from "@/themes/template-5/sections/MediaSplit";
 import Testimonials from "@/themes/template-5/sections/Testimonials";
 import ContactBand from "@/themes/template-5/sections/ContactBand";
@@ -25,15 +25,15 @@ export default function Template5({ data }: { data: SiteData }) {
         <Amenities data={data} />
         <FeaturedProperties data={data} />
         <ApartmentPlan data={data} />
-        <Gallery data={data} />
+        <DesignShowcase data={data} />
         <MediaSplit data={data} />
         <Testimonials data={data} />
-        <ContactBand data={data} />
         <Highlights data={data} />
         <VideoCta data={data} />
         <Faq data={data} />
         <Stats data={data} />
         <News data={data} />
+        <ContactBand data={data} />
       </main>
       <Footer data={data} />
       <ScrollTop />

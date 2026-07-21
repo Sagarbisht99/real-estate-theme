@@ -78,7 +78,6 @@ export default function Team({ data }: { data: SiteData }) {
 
           <div
             ref={scroller}
-            data-lenis-prevent
             className="flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain pb-2 touch-pan-x sm:gap-6 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             {team.items.map((agent) => (

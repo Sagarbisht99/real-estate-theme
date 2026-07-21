@@ -12,7 +12,7 @@ export default function Faq({ data }: { data: SiteData }) {
   const active = faq.items[open] ?? faq.items[0];
 
   return (
-    <section className="bg-[#0b161e] px-4 py-20 md:px-6">
+    <section className="bg-[#0b161e] px-4 py-12 md:px-6 md:py-16">
       <div className="mx-auto max-w-7xl">
         <FadeUp className="mb-10">
           <WriteFromX

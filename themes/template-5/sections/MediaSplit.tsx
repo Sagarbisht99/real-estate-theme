@@ -11,7 +11,7 @@ export default function MediaSplit({ data }: { data: SiteData }) {
   const [main, setMain] = useState(media.mainImage);
 
   return (
-    <section className="bg-[#0b161e] px-4 py-20 md:px-6">
+    <section className="bg-[#0b161e] px-4 py-12 md:px-6 md:py-16">
       <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-2">
         <FadeUp>
           <div className="relative aspect-[16/11] overflow-hidden">
