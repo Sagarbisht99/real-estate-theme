@@ -16,25 +16,25 @@ export default function Testimonials({ data }: { data: SiteData }) {
   const next = () => setIndex((i) => (i === testimonials.items.length - 1 ? 0 : i + 1));
 
   return (
-    <section id="testimonials" className="bg-[#1a1612] px-4 py-20">
+    <section id="testimonials" className="bg-[#1a1612] px-4 py-12 sm:py-16 md:py-20">
       <div className="mx-auto max-w-7xl">
         <WriteFromX
           as="h2"
           text={testimonials.title}
           mode="word"
-          className="mx-auto max-w-3xl text-center text-3xl font-extrabold text-white md:text-4xl"
+          className="mx-auto max-w-3xl text-center text-2xl font-extrabold text-white sm:text-3xl md:text-4xl"
         />
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-2">
+        <div className="mt-8 grid gap-5 sm:mt-12 sm:gap-6 lg:grid-cols-2">
           <FadeUp>
-            <div className="flex h-full min-h-[320px] flex-col items-center justify-center rounded-[1.75rem] bg-[#d9ecf7] p-10 text-center">
-              <FaAward className="mb-6 text-6xl text-[#1e3a5f]" />
-              <p className="max-w-sm text-lg font-bold text-[#1e3a5f]">{testimonials.awardTitle}</p>
+            <div className="flex h-full min-h-[240px] flex-col items-center justify-center rounded-2xl bg-[#d9ecf7] p-6 text-center sm:min-h-[320px] sm:rounded-[1.75rem] sm:p-10">
+              <FaAward className="mb-4 text-5xl text-[#1e3a5f] sm:mb-6 sm:text-6xl" />
+              <p className="max-w-sm text-base font-bold text-[#1e3a5f] sm:text-lg">{testimonials.awardTitle}</p>
             </div>
           </FadeUp>
 
           <FadeUp delay={0.1}>
-            <div className="relative min-h-[320px] rounded-[1.75rem] bg-white p-8 md:p-10">
+            <div className="relative min-h-[280px] rounded-2xl bg-white p-5 sm:min-h-[320px] sm:rounded-[1.75rem] sm:p-8 md:p-10">
               <div className="mb-4 flex items-start justify-between gap-4">
                 <div className="relative h-16 w-16 overflow-hidden rounded-full">
                   <AnimatePresence mode="wait">

@@ -206,6 +206,8 @@ export const motionTheme = {
   "template-3": { cursor: "bg-[#c9a227]" },
   "template-4": { cursor: "bg-[#ff4d30]" },
   "template-5": { cursor: "bg-[#ceff05]" },
+  "template-6": { cursor: "bg-[#c44536]" },
+  "template-7": { cursor: "bg-[#111]" },
 } as const;
 
 export { fadeUp };

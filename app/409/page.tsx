@@ -11,6 +11,10 @@ import Header4 from "@/themes/template-4/Header";
 import Footer4 from "@/themes/template-4/Footer";
 import Header5 from "@/themes/template-5/Header";
 import Footer5 from "@/themes/template-5/Footer";
+import Header6 from "@/themes/template-6/Header";
+import Footer6 from "@/themes/template-6/Footer";
+import Header7 from "@/themes/template-7/Header";
+import Footer7 from "@/themes/template-7/Footer";
 
 const chrome = {
   "template-1": { Header: Header1, Footer: Footer1 },
@@ -18,6 +22,8 @@ const chrome = {
   "template-3": { Header: Header3, Footer: Footer3 },
   "template-4": { Header: Header4, Footer: Footer4 },
   "template-5": { Header: Header5, Footer: Footer5 },
+  "template-6": { Header: Header6, Footer: Footer6 },
+  "template-7": { Header: Header7, Footer: Footer7 },
 } as const;
 
 type Props = {

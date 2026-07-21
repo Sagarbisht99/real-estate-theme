@@ -163,12 +163,12 @@ export default function Header({ data }: { data: SiteData }) {
 
         {open && (
           <div className="border-t border-white/10 px-4 py-4 lg:hidden">
-            <ul className="flex flex-col gap-2">
+            <ul className="flex flex-col gap-1">
               {data.navigation.map((item) => (
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="block rounded-md px-3 py-2 text-sm hover:bg-white/5"
+                    className="block rounded-md px-3 py-2.5 text-sm hover:bg-white/5"
                     onClick={() => setOpen(false)}
                   >
                     {item.label}
@@ -176,6 +176,31 @@ export default function Header({ data }: { data: SiteData }) {
                 </li>
               ))}
             </ul>
+            <div className="mt-4 space-y-2 border-t border-white/10 pt-4">
+              {data.headerActions.map((action) => (
+                <Link
+                  key={action.label}
+                  href={action.href}
+                  className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm text-white/90 hover:bg-white/5"
+                  onClick={() => setOpen(false)}
+                >
+                  {action.icon === "user" ? (
+                    <FaUser />
+                  ) : (
+                    <FaPlus className="rounded-full border border-white/40 p-0.5 text-xs" />
+                  )}
+                  {action.label}
+                </Link>
+              ))}
+              <Link
+                href={data.ctaQuote.href}
+                className="mt-2 flex items-center justify-center gap-2 rounded-md bg-red-600 px-4 py-3 text-sm font-semibold text-white"
+                onClick={() => setOpen(false)}
+              >
+                <FaQuoteLeft className="text-xs" />
+                {data.ctaQuote.label}
+              </Link>
+            </div>
           </div>
         )}
       </nav>

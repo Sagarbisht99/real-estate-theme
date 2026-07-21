@@ -2,12 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import {
-  FaSearch,
-  FaMapMarkerAlt,
-  FaChevronLeft,
-  FaChevronRight,
-} from "react-icons/fa";
+import { FaSearch, FaMapMarkerAlt } from "react-icons/fa";
 import { RevealUp } from "@/lib/motion";
 import type { SiteData } from "@/lib/types";
 
@@ -16,7 +11,7 @@ export default function Hero({ data }: { data: SiteData }) {
   const [activeTab, setActiveTab] = useState(0);
 
   return (
-    <section className="relative min-h-[620px] overflow-hidden">
+    <section className="relative min-h-[72vh] overflow-hidden md:min-h-[85vh]">
       <Image
         src={hero.backgroundImage}
         alt=""
@@ -25,85 +20,81 @@ export default function Hero({ data }: { data: SiteData }) {
         className="object-cover"
         sizes="100vw"
       />
-      <div className="absolute inset-0 bg-[#0b162a]/70" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#0b162a]/90 via-[#0b162a]/55 to-[#0b162a]/25" />
 
-      <button
-        type="button"
-        className="absolute left-4 top-1/2 z-10 hidden h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 text-white transition hover:bg-white/10 md:flex"
-        aria-label="Previous"
-      >
-        <FaChevronLeft />
-      </button>
-      <button
-        type="button"
-        className="absolute right-4 top-1/2 z-10 hidden h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 text-white transition hover:bg-white/10 md:flex"
-        aria-label="Next"
-      >
-        <FaChevronRight />
-      </button>
+      <div className="relative mx-auto flex min-h-[72vh] max-w-7xl flex-col justify-between px-4 pb-0 pt-16 sm:pt-20 md:min-h-[85vh] md:px-6 md:pt-28">
+        <div className="max-w-xl">
+          <RevealUp>
+            <span className="inline-flex bg-red-600 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-white">
+              {hero.badge}
+            </span>
+          </RevealUp>
+          <RevealUp delay={0.08}>
+            <h1 className="mt-4 font-serif text-[2rem] font-bold leading-[1.15] text-white sm:text-4xl md:mt-5 md:text-5xl lg:text-6xl">
+              {hero.title}
+            </h1>
+          </RevealUp>
+          <RevealUp delay={0.14}>
+            <p className="mt-3 max-w-md text-sm leading-relaxed text-white/75 sm:mt-4 md:text-base">
+              {hero.subtitle || hero.description}
+            </p>
+          </RevealUp>
+        </div>
 
-      <div className="relative mx-auto flex max-w-5xl flex-col items-center px-4 pb-16 pt-24 text-center">
-        <RevealUp>
-          <span className="mb-5 inline-flex rounded-full bg-red-600 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-white">
-            {hero.badge}
-          </span>
-        </RevealUp>
-        <RevealUp delay={0.08}>
-          <h1 className="max-w-3xl font-serif text-4xl font-bold leading-tight text-white md:text-5xl lg:text-[3.25rem]">
-            {hero.title}
-          </h1>
-        </RevealUp>
-
-        <RevealUp delay={0.16} className="mt-10 flex flex-wrap justify-center gap-2">
-          {hero.tabs.map((tab, i) => (
-            <button
-              key={tab}
-              type="button"
-              onClick={() => setActiveTab(i)}
-              className={`rounded-md border px-5 py-2.5 text-sm font-medium transition ${
-                activeTab === i
-                  ? "border-white bg-white text-slate-900"
-                  : "border-white/50 bg-transparent text-white hover:bg-white/10"
-              }`}
+        <RevealUp delay={0.2} className="mt-10 w-full translate-y-0 sm:mt-12 md:mt-16">
+          <div className="rounded-t-2xl bg-white p-3 shadow-2xl sm:p-4 md:p-5">
+            <div
+              data-lenis-prevent
+              className="mb-3 flex gap-1 overflow-x-auto border-b border-slate-100 pb-3 [-ms-overflow-style:none] [scrollbar-width:none] touch-pan-x [&::-webkit-scrollbar]:hidden sm:mb-4"
             >
-              {tab}
-            </button>
-          ))}
-        </RevealUp>
-
-        <RevealUp delay={0.22} className="mt-6 w-full max-w-4xl">
-          <form
-            onSubmit={(e) => e.preventDefault()}
-            className="flex w-full flex-col gap-2 rounded-lg bg-white p-3 shadow-2xl sm:flex-row sm:items-stretch"
-          >
-            <label className="flex flex-1 items-center gap-2 rounded-md border border-slate-200 px-3 py-2.5">
-              <FaMapMarkerAlt className="text-red-600" />
-              <input
-                type="text"
-                placeholder={hero.search.locationPlaceholder}
-                className="w-full bg-transparent text-sm text-slate-800 outline-none placeholder:text-slate-400"
-              />
-            </label>
-            <select className="flex-1 rounded-md border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-600 outline-none">
-              <option>{hero.search.typeLabel}</option>
-              {hero.search.types.map((t) => (
-                <option key={t}>{t}</option>
+              {hero.tabs.map((tab, i) => (
+                <button
+                  key={tab}
+                  type="button"
+                  onClick={() => setActiveTab(i)}
+                  className={`shrink-0 px-3 py-2 text-sm font-semibold transition sm:px-4 ${
+                    activeTab === i
+                      ? "border-b-2 border-red-600 text-slate-900"
+                      : "text-slate-500 hover:text-slate-800"
+                  }`}
+                >
+                  {tab}
+                </button>
               ))}
-            </select>
-            <select className="flex-1 rounded-md border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-600 outline-none">
-              <option>{hero.search.categoryLabel}</option>
-              {hero.search.categories.map((c) => (
-                <option key={c}>{c}</option>
-              ))}
-            </select>
-            <button
-              type="submit"
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-red-600 px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-red-700"
+            </div>
+            <form
+              onSubmit={(e) => e.preventDefault()}
+              className="grid gap-3 sm:grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_auto]"
             >
-              <FaSearch />
-              {hero.search.buttonLabel}
-            </button>
-          </form>
+              <label className="flex items-center gap-2 border border-slate-200 px-3 py-3">
+                <FaMapMarkerAlt className="text-red-600" />
+                <input
+                  type="text"
+                  placeholder={hero.search.locationPlaceholder}
+                  className="w-full bg-transparent text-sm text-slate-800 outline-none placeholder:text-slate-400"
+                />
+              </label>
+              <select className="border border-slate-200 bg-white px-3 py-3 text-sm text-slate-600 outline-none">
+                <option>{hero.search.typeLabel}</option>
+                {hero.search.types.map((t) => (
+                  <option key={t}>{t}</option>
+                ))}
+              </select>
+              <select className="border border-slate-200 bg-white px-3 py-3 text-sm text-slate-600 outline-none">
+                <option>{hero.search.categoryLabel}</option>
+                {hero.search.categories.map((c) => (
+                  <option key={c}>{c}</option>
+                ))}
+              </select>
+              <button
+                type="submit"
+                className="inline-flex items-center justify-center gap-2 bg-red-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
+              >
+                <FaSearch />
+                {hero.search.buttonLabel}
+              </button>
+            </form>
+          </div>
         </RevealUp>
       </div>
     </section>

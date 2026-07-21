@@ -60,12 +60,12 @@ export default function Header({ data }: { data: SiteData }) {
       </div>
 
       <div className="border-b border-black/5 bg-[#f8f7f0]/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4">
-          <Link href="/?theme=template-2" className="flex items-center gap-2">
-            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#e35e25] text-white">
-              <FaHome />
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:py-4">
+          <Link href="/?theme=template-2" className="flex min-w-0 items-center gap-2">
+            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#e35e25] text-white sm:h-9 sm:w-9">
+              <FaHome className="text-sm sm:text-base" />
             </span>
-            <span className="text-xl font-extrabold tracking-tight">{inicio.brand.name}</span>
+            <span className="truncate text-lg font-extrabold tracking-tight sm:text-xl">{inicio.brand.name}</span>
           </Link>
 
           <nav className="hidden items-center gap-6 lg:flex">
@@ -107,7 +107,12 @@ export default function Header({ data }: { data: SiteData }) {
             </button>
           </div>
 
-          <button type="button" className="lg:hidden" onClick={() => setOpen((v) => !v)}>
+          <button
+            type="button"
+            className="flex h-10 w-10 items-center justify-center rounded-lg text-xl lg:hidden"
+            onClick={() => setOpen((v) => !v)}
+            aria-label="Toggle menu"
+          >
             {open ? <FaTimes /> : <FaBars />}
           </button>
         </div>
@@ -116,18 +121,26 @@ export default function Header({ data }: { data: SiteData }) {
           <motion.div
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
-            className="border-t border-black/5 px-4 py-3 lg:hidden"
+            className="border-t border-black/5 px-4 py-4 lg:hidden"
           >
             {inicio.navigation.map((item) => (
               <Link
                 key={item.label}
-                href={`${item.href}?theme=template-2`}
-                className="block py-2 text-sm font-medium"
+                href={`${item.href}${item.href.includes("?") ? "&" : "?"}theme=template-2`}
+                className="block rounded-lg px-3 py-2.5 text-sm font-medium transition hover:bg-black/5"
                 onClick={() => setOpen(false)}
               >
                 {item.label}
               </Link>
             ))}
+            <Link
+              href="/contact?theme=template-2"
+              className="mt-4 flex items-center justify-center gap-2 rounded-lg bg-[#1a1612] px-4 py-3 text-sm font-semibold text-white"
+              onClick={() => setOpen(false)}
+            >
+              {inicio.cta.label}
+              <FaArrowUp className="text-[10px]" />
+            </Link>
           </motion.div>
         )}
       </div>

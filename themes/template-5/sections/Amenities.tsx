@@ -9,7 +9,7 @@ import {
   FaTags,
   FaArrowRight,
 } from "react-icons/fa";
-import { FadeUp, WriteFromX, Stagger, StaggerItem } from "@/themes/template-5/motion";
+import { FadeUp, WriteFromX } from "@/themes/template-5/motion";
 import type { SiteData } from "@/lib/types";
 
 const icons: Record<string, React.ReactNode> = {
@@ -24,37 +24,14 @@ export default function Amenities({ data }: { data: SiteData }) {
   const { amenities, living } = data.homeify;
 
   return (
-    <section className="bg-[#0b161e] px-4 py-20 md:px-6">
+    <section className="relative bg-[#0b161e] px-4 py-16 md:px-6 md:py-20">
       <div className="mx-auto max-w-7xl">
-        <Stagger className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {amenities.map((item) => (
-            <StaggerItem key={item.title}>
-              <article
-                className={`group rounded-xl bg-[#122532] px-4 py-8 text-center transition hover:-translate-y-1 ${
-                  item.featured ? "border-t-2 border-[#ceff05]" : "border-t-2 border-transparent"
-                }`}
-              >
-                <span
-                  className={`mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full border text-xl ${
-                    item.featured
-                      ? "border-[#ceff05] text-[#ceff05]"
-                      : "border-white/20 text-white group-hover:border-[#ceff05] group-hover:text-[#ceff05]"
-                  }`}
-                >
-                  {icons[item.icon] ?? <FaHome />}
-                </span>
-                <h3 className="font-serif text-lg text-white">{item.title}</h3>
-              </article>
-            </StaggerItem>
-          ))}
-        </Stagger>
-
-        <div className="mt-16 flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
+        <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <WriteFromX
             as="h2"
             text={living.title}
             mode="word"
-            className="max-w-2xl font-serif text-3xl text-white md:text-5xl"
+            className="max-w-2xl text-3xl font-bold text-white md:text-5xl"
           />
           <FadeUp>
             <Link
@@ -66,6 +43,30 @@ export default function Amenities({ data }: { data: SiteData }) {
             </Link>
           </FadeUp>
         </div>
+
+        <FadeUp delay={0.1} className="mt-12 md:mt-16">
+          <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-center gap-3 rounded-2xl border border-white/10 bg-[#122532]/80 px-4 py-5 backdrop-blur md:gap-2 md:px-6">
+            {amenities.map((item) => (
+              <div
+                key={item.title}
+                className={`group flex min-w-[120px] flex-1 flex-col items-center gap-2 rounded-xl px-3 py-4 transition ${
+                  item.featured ? "bg-[#ceff05]/10" : "hover:bg-white/5"
+                }`}
+              >
+                <span
+                  className={`flex h-12 w-12 items-center justify-center rounded-full border text-lg ${
+                    item.featured
+                      ? "border-[#ceff05] text-[#ceff05]"
+                      : "border-white/25 text-white group-hover:border-[#ceff05] group-hover:text-[#ceff05]"
+                  }`}
+                >
+                  {icons[item.icon] ?? <FaHome />}
+                </span>
+                <p className="text-center text-xs font-medium text-white/80">{item.title}</p>
+              </div>
+            ))}
+          </div>
+        </FadeUp>
       </div>
     </section>
   );

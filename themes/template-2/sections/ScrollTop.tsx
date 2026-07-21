@@ -22,7 +22,7 @@ export default function ScrollTop() {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.8 }}
-          className="fixed bottom-6 right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full bg-[#e35e25] text-white shadow-lg transition hover:bg-[#c94f1c]"
+          className="fixed bottom-4 right-4 z-50 flex h-11 w-11 items-center justify-center rounded-full bg-[#e35e25] text-white shadow-lg transition hover:bg-[#c94f1c] sm:bottom-6 sm:right-6 sm:h-12 sm:w-12"
           aria-label="Back to top"
         >
           <FaArrowUp />

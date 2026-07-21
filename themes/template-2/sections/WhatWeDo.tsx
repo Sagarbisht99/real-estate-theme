@@ -23,9 +23,9 @@ export default function WhatWeDo({ data }: { data: SiteData }) {
   const { whatWeDo } = data.inicio;
 
   return (
-    <section className="bg-[#f3f1e8] px-4 py-20">
-      <div className="mx-auto grid max-w-7xl items-start gap-10 lg:grid-cols-3">
-        <FadeUp>
+    <section className="bg-[#f3f1e8] px-4 py-12 sm:py-16 md:py-20">
+      <div className="mx-auto grid max-w-7xl items-start gap-8 sm:gap-10 lg:grid-cols-3">
+        <FadeUp className="order-1">
           <p className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#e35e25]">
             <FaHome /> {whatWeDo.eyebrow}
           </p>
@@ -33,7 +33,7 @@ export default function WhatWeDo({ data }: { data: SiteData }) {
             as="h2"
             text={whatWeDo.title}
             mode="word"
-            className="text-3xl font-extrabold leading-tight md:text-4xl"
+            className="text-2xl font-extrabold leading-tight sm:text-3xl md:text-4xl"
           />
           <Typewriter
             as="p"
@@ -52,14 +52,14 @@ export default function WhatWeDo({ data }: { data: SiteData }) {
           </ul>
         </FadeUp>
 
-        <FadeUp delay={0.1} className="relative mx-auto w-full max-w-sm">
-          <div className="absolute inset-6 rounded-[2rem] bg-[#cfe8f5]" />
-          <div className="relative aspect-[3/4] overflow-hidden rounded-[2rem] shadow-xl">
+        <FadeUp delay={0.1} className="relative order-2 mx-auto w-full max-w-sm lg:order-2">
+          <div className="absolute inset-4 rounded-[1.5rem] bg-[#cfe8f5] sm:inset-6 sm:rounded-[2rem]" />
+          <div className="relative aspect-[3/4] overflow-hidden rounded-[1.5rem] shadow-xl sm:rounded-[2rem]">
             <Image src={whatWeDo.image} alt="" fill className="object-cover" sizes="380px" />
           </div>
         </FadeUp>
 
-        <Stagger className="space-y-5">
+        <Stagger className="order-3 space-y-4 sm:space-y-5">
           {whatWeDo.services.map((service) => (
             <StaggerItem key={service.title}>
               <article className="group flex gap-4 rounded-2xl bg-transparent p-3 transition hover:bg-white hover:shadow-md">

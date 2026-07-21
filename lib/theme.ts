@@ -6,6 +6,8 @@ const VALID: ThemeId[] = [
   "template-3",
   "template-4",
   "template-5",
+  "template-6",
+  "template-7",
 ];
 
 export function resolveTheme(themeParam?: string | null): ThemeId {
@@ -35,4 +37,6 @@ export const themeShellClass: Record<ThemeId, string> = {
   "template-3": "theme-t3 min-h-screen bg-[#0a0a0a] text-zinc-100",
   "template-4": "theme-t4 min-h-screen bg-white text-[#111827]",
   "template-5": "theme-t5 min-h-screen bg-[#0b161e] text-white",
+  "template-6": "theme-t6 min-h-screen overflow-x-hidden bg-[#faf8f4] text-[#141414]",
+  "template-7": "theme-t7 min-h-screen bg-white text-[#111]",
 };

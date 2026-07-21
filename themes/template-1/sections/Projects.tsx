@@ -25,10 +25,10 @@ export default function Projects({ data }: { data: SiteData }) {
           </RevealUp>
         </div>
 
-        <Stagger className="grid gap-x-8 gap-y-14 sm:grid-cols-2">
+        <Stagger className="grid gap-x-8 gap-y-16 pb-4 sm:grid-cols-2 sm:gap-y-14">
           {projects.items.map((project) => (
             <StaggerItem key={project.id}>
-              <article className="group relative">
+              <article className="group relative mb-8 sm:mb-0">
                 <div className="relative aspect-[16/10] overflow-hidden rounded-lg">
                   <Image
                     src={project.image}
@@ -38,8 +38,10 @@ export default function Projects({ data }: { data: SiteData }) {
                     sizes="(max-width:768px) 100vw, 50vw"
                   />
                 </div>
-                <div className="absolute -bottom-7 left-1/2 w-[78%] -translate-x-1/2 rounded-md bg-white px-6 py-4 text-center shadow-lg">
-                  <h3 className="font-serif text-lg font-bold text-slate-900">{project.title}</h3>
+                <div className="absolute -bottom-7 left-1/2 w-[88%] -translate-x-1/2 rounded-md bg-white px-4 py-3 text-center shadow-lg sm:w-[78%] sm:px-6 sm:py-4">
+                  <h3 className="font-serif text-base font-bold text-slate-900 sm:text-lg">
+                    {project.title}
+                  </h3>
                   <p className="mt-1 text-xs font-medium tracking-widest text-slate-400">
                     {project.location}
                   </p>
