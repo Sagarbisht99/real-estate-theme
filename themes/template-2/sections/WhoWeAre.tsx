@@ -1,10 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { FaHome } from "react-icons/fa";
 import { motion, useMotionValue, useTransform, animate } from "framer-motion";
 import { useEffect, useRef } from "react";
-import { Stagger, StaggerItem, WriteFromX, Typewriter } from "../motion";
+import { WriteFromX, Typewriter, FadeUp } from "../motion";
 import type { SiteData } from "@/lib/types";
 
 function CountUp({ value }: { value: string }) {
@@ -32,58 +31,54 @@ export default function WhoWeAre({ data }: { data: SiteData }) {
   const { whoWeAre } = data.inicio;
 
   return (
-    <section className="bg-[#f8f7f0] px-4 py-20">
-      <div className="mx-auto max-w-7xl">
-        <div className="mx-auto max-w-4xl text-center">
+    <section className="bg-[#f8f7f0] px-4 py-12 sm:py-16 md:py-24">
+      <div className="mx-auto grid max-w-7xl items-start gap-8 sm:gap-12 lg:grid-cols-[1fr_0.95fr] lg:gap-16">
+        {/* Text first on mobile, images on right for desktop */}
+        <div className="order-1 lg:order-2 lg:sticky lg:top-28 lg:self-start">
           <Typewriter
             as="p"
             text={whoWeAre.eyebrow}
             speed={40}
-            className="mb-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#e35e25]"
+            className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#e35e25] sm:mb-4"
           />
           <WriteFromX
             as="h2"
             text={whoWeAre.title}
             mode="word"
-            delay={0.35}
-            className="text-2xl font-extrabold leading-snug md:text-4xl"
+            delay={0.25}
+            className="text-xl font-extrabold leading-snug sm:text-2xl md:text-4xl"
           />
+
+          <div className="mt-8 border-t border-black/10 sm:mt-10">
+            {whoWeAre.stats.map((stat, i) => (
+              <FadeUp key={stat.label} delay={i * 0.05}>
+                <div className="flex items-baseline justify-between gap-3 border-b border-black/10 py-4 sm:gap-4 sm:py-5">
+                  <p className="text-xs text-black/50 sm:text-sm">{stat.label}</p>
+                  <p className="text-2xl font-extrabold text-[#1a1a1a] sm:text-3xl md:text-4xl">
+                    <CountUp value={stat.value} />
+                  </p>
+                </div>
+              </FadeUp>
+            ))}
+          </div>
         </div>
 
-        <div className="relative mx-auto mt-12 flex max-w-4xl flex-wrap items-center justify-center gap-6">
-          <motion.div
-            className="inicio-float relative h-48 w-40 overflow-hidden rounded-3xl shadow-lg md:h-56 md:w-48"
-            initial={{ opacity: 0, x: -40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-          >
-            <Image src={whoWeAre.images[0]} alt="" fill className="object-cover" sizes="200px" />
-          </motion.div>
-          <motion.div
-            className="inicio-float relative h-56 w-52 overflow-hidden rounded-3xl shadow-lg md:h-64 md:w-60"
-            style={{ animationDelay: "0.6s" }}
-            initial={{ opacity: 0, x: 40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-          >
-            <Image src={whoWeAre.images[1]} alt="" fill className="object-cover" sizes="240px" />
-          </motion.div>
-          <span className="absolute -bottom-2 right-10 h-4 w-4 rounded-full bg-[#e35e25]" />
-        </div>
-
-        <Stagger className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {whoWeAre.stats.map((stat) => (
-            <StaggerItem key={stat.label}>
-              <div className="rounded-2xl bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-                <FaHome className="mb-3 text-[#e35e25]" />
-                <p className="text-3xl font-extrabold">
-                  <CountUp value={stat.value} />
-                </p>
-                <p className="mt-1 text-sm text-black/50">{stat.label}</p>
-              </div>
-            </StaggerItem>
+        <div className="relative order-2 space-y-3 sm:space-y-4 lg:order-1">
+          {whoWeAre.images.map((src, i) => (
+            <motion.div
+              key={src}
+              className={`relative overflow-hidden rounded-3xl ${
+                i === 0 ? "aspect-[4/3]" : "aspect-[16/10]"
+              }`}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.1 }}
+            >
+              <Image src={src} alt="" fill className="object-cover" sizes="50vw" />
+            </motion.div>
           ))}
-        </Stagger>
+        </div>
       </div>
     </section>
   );

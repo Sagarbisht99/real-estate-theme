@@ -18,10 +18,10 @@ export default function Testimonial({ data }: { data: SiteData }) {
     setIndex((i) => (i === testimonial.items.length - 1 ? 0 : i + 1));
 
   return (
-    <section className="bg-[#fafaf8] px-4 py-20 md:px-6">
-      <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-2">
-        <FadeUp>
-          <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
+    <section className="bg-[#fafaf8] px-4 py-16 sm:py-20 md:px-6">
+      <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-2 lg:items-stretch">
+        <FadeUp className="h-full">
+          <div className="relative h-full min-h-[420px] overflow-hidden rounded-[2rem]">
             <Image
               src={testimonial.image}
               alt=""
@@ -32,7 +32,7 @@ export default function Testimonial({ data }: { data: SiteData }) {
           </div>
         </FadeUp>
 
-        <FadeUp delay={0.1}>
+        <FadeUp delay={0.1} className="h-full">
           <div className="flex h-full flex-col rounded-[2rem] bg-[#f3f2ee] p-8 md:p-10">
             <p className="mb-4 inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.18em] text-[#ff4d30]">
               <span className="inline-flex gap-1">
@@ -45,9 +45,9 @@ export default function Testimonial({ data }: { data: SiteData }) {
               as="h2"
               text={testimonial.title}
               mode="word"
-              className="text-3xl font-extrabold leading-tight md:text-4xl"
+              className="text-2xl font-extrabold leading-tight sm:text-3xl md:text-4xl"
             />
-            <span className="mt-6 text-5xl font-serif leading-none text-[#ff4d30]">“</span>
+            <span className="mt-4 text-4xl font-serif leading-none text-[#ff4d30] md:mt-5 md:text-5xl">“</span>
 
             <AnimatePresence mode="wait">
               <motion.p
@@ -55,13 +55,13 @@ export default function Testimonial({ data }: { data: SiteData }) {
                 initial={{ opacity: 0, x: 24 }}
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: -24 }}
-                className="mt-2 text-sm leading-relaxed text-slate-700 md:text-base"
+                className="mt-1 grow text-sm leading-relaxed text-slate-700 md:text-base"
               >
                 {item.quote}
               </motion.p>
             </AnimatePresence>
 
-            <div className="mt-8 flex items-center justify-between gap-4">
+            <div className="mt-6 flex items-center justify-between gap-4 md:mt-8">
               <div className="flex items-center gap-3">
                 <div className="relative h-12 w-12 overflow-hidden rounded-full">
                   <Image src={item.avatar} alt={item.name} fill className="object-cover" sizes="48px" />
@@ -91,7 +91,7 @@ export default function Testimonial({ data }: { data: SiteData }) {
               </div>
             </div>
 
-            <div className="mt-auto flex items-center gap-4 rounded-2xl bg-white px-5 py-4">
+            <div className="mt-6 flex items-center gap-4 rounded-2xl bg-white px-5 py-4 md:mt-8">
               <p className="text-4xl font-extrabold tracking-tight text-transparent [-webkit-text-stroke:1.5px_#111]">
                 {testimonial.stat}
                 <span className="text-[#ff4d30] [-webkit-text-stroke:0]">+</span>

@@ -17,18 +17,18 @@ export default function Properties({ data }: { data: SiteData }) {
   return (
     <section className="bg-[#f8f9fb] py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-4">
-        <div className="mb-10 flex items-end justify-between gap-4">
+        <div className="mb-8 flex items-end justify-between gap-4 sm:mb-10">
           <RevealUp>
             <p className="mb-2 text-sm font-semibold text-red-600">{properties.eyebrow}</p>
-            <h2 className="font-serif text-3xl font-bold text-slate-900 md:text-4xl">
+            <h2 className="font-serif text-2xl font-bold text-slate-900 sm:text-3xl md:text-4xl">
               {properties.title}
             </h2>
           </RevealUp>
-          <div className="flex gap-2">
+          <div className="flex shrink-0 gap-2">
             <button
               type="button"
               onClick={() => scroll(-1)}
-              className="flex h-10 w-10 items-center justify-center border border-slate-200 bg-white text-slate-700 transition hover:border-red-600 hover:text-red-600"
+              className="flex h-9 w-9 items-center justify-center border border-slate-200 bg-white text-slate-700 transition hover:border-red-600 hover:text-red-600 sm:h-10 sm:w-10"
               aria-label="Previous"
             >
               <FaChevronLeft />
@@ -36,7 +36,7 @@ export default function Properties({ data }: { data: SiteData }) {
             <button
               type="button"
               onClick={() => scroll(1)}
-              className="flex h-10 w-10 items-center justify-center border border-slate-200 bg-white text-slate-700 transition hover:border-red-600 hover:text-red-600"
+              className="flex h-9 w-9 items-center justify-center border border-slate-200 bg-white text-slate-700 transition hover:border-red-600 hover:text-red-600 sm:h-10 sm:w-10"
               aria-label="Next"
             >
               <FaChevronRight />
@@ -46,13 +46,13 @@ export default function Properties({ data }: { data: SiteData }) {
 
         <div
           ref={scroller}
-          className="flex gap-6 overflow-x-auto pb-2"
-          style={{ scrollbarWidth: "none" }}
+          data-lenis-prevent
+          className="flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain pb-2 touch-pan-x sm:gap-6 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {properties.items.map((item) => (
             <article
               key={item.id}
-              className="w-80 shrink-0 overflow-hidden rounded-lg bg-white shadow-md md:w-[340px]"
+              className="w-[85vw] max-w-[320px] shrink-0 snap-start overflow-hidden rounded-lg bg-white shadow-md sm:w-80 md:w-[340px]"
             >
               <div className="relative aspect-[4/3]">
                 <Image

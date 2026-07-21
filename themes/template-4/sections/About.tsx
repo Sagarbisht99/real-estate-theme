@@ -2,60 +2,73 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { FaArrowRight, FaBuilding, FaUserFriends, FaStar, FaTimes } from "react-icons/fa";
+import { FaArrowRight, FaBuilding, FaUserFriends, FaStar, FaCheck } from "react-icons/fa";
 import { motion } from "framer-motion";
 import { FadeUp, WriteFromX, Typewriter } from "../motion";
 import type { SiteData } from "@/lib/types";
 
 const icons: Record<string, React.ReactNode> = {
-  portfolio: <FaBuilding className="text-2xl" />,
-  experts: <FaUserFriends className="text-2xl" />,
+  portfolio: <FaBuilding className="text-xl" />,
+  experts: <FaUserFriends className="text-xl" />,
 };
 
 export default function About({ data }: { data: SiteData }) {
   const { about } = data.renvia;
 
   return (
-    <section className="relative overflow-hidden bg-white px-4 py-20 md:px-6">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
-        <FadeUp className="relative mx-auto w-full max-w-lg">
-          <div className="relative h-[460px]">
-            <div className="absolute right-0 top-0 h-56 w-44 overflow-hidden rounded-3xl shadow-lg md:h-64 md:w-52">
-              <Image src={about.images[0]} alt="" fill className="object-cover" sizes="220px" />
+    <section className="relative overflow-hidden bg-white px-4 py-16 sm:py-20 md:px-6">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 sm:gap-12 lg:grid-cols-2">
+        {/* Left — clean stacked image composition */}
+        <FadeUp className="relative mx-auto w-full max-w-xl">
+          <div className="relative h-[420px] sm:h-[480px]">
+            {/* Main image */}
+            <div className="absolute right-0 top-0 h-[78%] w-[78%] overflow-hidden rounded-3xl shadow-lg">
+              <Image src={about.images[0]} alt="" fill className="object-cover" sizes="(max-width: 1024px) 90vw, 45vw" />
             </div>
-            <div className="absolute bottom-8 left-0 h-60 w-48 overflow-hidden rounded-3xl shadow-xl md:h-72 md:w-56">
-              <Image src={about.images[1]} alt="" fill className="object-cover" sizes="240px" />
+
+            {/* Secondary image — overlaps bottom-left */}
+            <div className="absolute bottom-0 left-0 h-[46%] w-[52%] overflow-hidden rounded-3xl border-4 border-white shadow-xl">
+              <Image src={about.images[1]} alt="" fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
             </div>
+
+            {/* Experience badge — anchored to main image, bottom-right */}
             <motion.div
               initial={{ scale: 0.7, opacity: 0 }}
               whileInView={{ scale: 1, opacity: 1 }}
               viewport={{ once: true }}
-              className="absolute left-1/2 top-1/2 flex h-28 w-28 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full bg-[#ff4d30] text-center text-white shadow-xl"
+              className="absolute bottom-[44%] right-0 flex h-24 w-24 translate-x-1/3 translate-y-1/3 flex-col items-center justify-center rounded-full bg-[#ff4d30] text-center text-white shadow-xl ring-4 ring-white sm:h-28 sm:w-28"
             >
-              <span className="text-3xl font-extrabold leading-none">{about.experienceYears}</span>
-              <span className="mt-1 max-w-[70px] text-[8px] font-bold uppercase leading-tight tracking-wide">
+              <span className="text-2xl font-extrabold leading-none sm:text-3xl">{about.experienceYears}</span>
+              <span className="mt-1 max-w-[72px] text-[8px] font-bold uppercase leading-tight tracking-wide">
                 {about.experienceLabel}
               </span>
             </motion.div>
-            <div className="absolute -bottom-2 right-2 rounded-2xl bg-white p-4 shadow-xl">
-              <p className="text-2xl font-extrabold text-[#ff4d30]">{about.rating}</p>
-              <div className="mt-2 flex -space-x-2">
+
+            {/* Rating card — bottom-right, neatly aligned */}
+            <div className="absolute bottom-4 right-2 z-10 rounded-2xl bg-white p-4 shadow-xl sm:bottom-6">
+              <div className="flex items-center gap-3">
+                <p className="text-2xl font-extrabold text-[#ff4d30]">{about.rating}</p>
+                <div>
+                  <div className="flex gap-0.5 text-[#ff4d30]">
+                    {Array.from({ length: 5 }).map((_, i) => (
+                      <FaStar key={i} className="text-[10px]" />
+                    ))}
+                  </div>
+                  <p className="mt-1 text-[11px] text-slate-500">{about.ratingText}</p>
+                </div>
+              </div>
+              <div className="mt-3 flex -space-x-2">
                 {about.avatars.map((src) => (
                   <div key={src} className="relative h-7 w-7 overflow-hidden rounded-full ring-2 ring-white">
                     <Image src={src} alt="" fill className="object-cover" sizes="28px" />
                   </div>
                 ))}
               </div>
-              <div className="mt-2 flex gap-0.5 text-[#ff4d30]">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <FaStar key={i} className="text-[10px]" />
-                ))}
-              </div>
-              <p className="mt-1 text-[11px] text-slate-500">{about.ratingText}</p>
             </div>
           </div>
         </FadeUp>
 
+        {/* Right — content */}
         <div>
           <Typewriter
             as="p"
@@ -75,15 +88,19 @@ export default function About({ data }: { data: SiteData }) {
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
               {about.features.map((f) => (
                 <div key={f.title} className="flex items-center gap-3">
-                  <span className="text-slate-400">{icons[f.icon]}</span>
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#ff4d30]/10 text-[#ff4d30]">
+                    {icons[f.icon]}
+                  </span>
                   <span className="text-sm font-bold">{f.title}</span>
                 </div>
               ))}
             </div>
-            <ul className="mt-6 space-y-2">
+            <ul className="mt-6 space-y-3">
               {about.highlights.map((item) => (
-                <li key={item} className="flex items-start gap-2 text-sm text-slate-600">
-                  <FaTimes className="mt-1 shrink-0 text-[#ff4d30]" />
+                <li key={item} className="flex items-start gap-3 text-sm text-slate-600">
+                  <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#ff4d30] text-white">
+                    <FaCheck className="text-[10px]" />
+                  </span>
                   {item}
                 </li>
               ))}

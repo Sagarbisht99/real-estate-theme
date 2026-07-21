@@ -29,7 +29,6 @@
   ],
   "navigation": [
     { "label": "Home", "href": "/", "hasDropdown": false },
-    { "label": "Pages", "href": "#", "hasDropdown": true },
     { "label": "About Us", "href": "/about", "hasDropdown": false },
     { "label": "Services", "href": "/services", "hasDropdown": true },
     { "label": "Properties", "href": "/properties", "hasDropdown": true },
@@ -81,7 +80,7 @@
         "bedrooms": 4,
         "bathrooms": 2,
         "sqft": 1600,
-        "image": "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=800&q=80"
+        "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80"
       },
       {
         "id": 3,
@@ -136,7 +135,7 @@
     "title": "Our Recent Projects On Real Estate Which We Done Successfully",
     "stats": { "value": "129+", "label": "Projects Completed" },
     "items": [
-      {
+      { 
         "id": 1,
         "title": "Modern Apartment",
         "location": "NEW YORK, USA",
@@ -228,7 +227,7 @@
         "city": "Palm Springs",
         "location": "Palm Springs, CA, USA",
         "propertyCount": 9,
-        "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cd7c?w=800&q=80"
+        "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80"
       },
       {
         "id": 5,
@@ -242,7 +241,7 @@
         "city": "Sydney",
         "location": "Sydney, Australia",
         "propertyCount": 7,
-        "image": "https://images.unsplash.com/photo-1506973030872-47d56bd0fc9e?w=800&q=80"
+        "image": "https://images.unsplash.com/photo-1624138784614-87fd1b6528f8?w=800&q=80"
       }
     ]
   },
@@ -293,7 +292,7 @@
         "sqft": 1100,
         "garage": 1,
         "rooms": 4,
-        "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=900&q=80"
+        "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900&q=80"
       },
       {
         "id": 4,
@@ -373,7 +372,13 @@
     { "name": "Medi", "label": "Medi" },
     { "name": "INVA", "label": "INVA" },
     { "name": "PUFO", "label": "PUFO" },
-    { "name": "Jeel", "label": "Jeel" }
+    { "name": "Jeel", "label": "Jeel" },
+    { "name": "Homely", "label": "Homely" },
+    { "name": "Nestora", "label": "Nestora" },
+    { "name": "UrbanKey", "label": "UrbanKey" },
+    { "name": "Buildora", "label": "Buildora" },
+    { "name": "Skyline", "label": "Skyline" },
+    { "name": "Lumina", "label": "Lumina" }
   ],
   "newsletter": {
     "eyebrow": "Subscribe To Our Newsletter",
@@ -417,7 +422,7 @@
       {
         "title": "Market Trends For Luxury Homes",
         "date": "May 2024",
-        "image": "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=200&q=80",
+        "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=200&q=80",
         "href": "/blog"
       },
       {
@@ -502,7 +507,7 @@
           "excerpt": "What buyers are prioritizing in premium listings this year — from outdoor space to smart homes.",
           "date": "May 28, 2024",
           "category": "Market",
-          "image": "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=900&q=80",
+          "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900&q=80",
           "href": "/blog"
         },
         {
@@ -581,7 +586,6 @@
     "navigation": [
       { "label": "Home", "href": "/", "hasDropdown": true },
       { "label": "About", "href": "/about", "hasDropdown": false },
-      { "label": "Pages", "href": "#", "hasDropdown": true },
       { "label": "Service", "href": "/services", "hasDropdown": true },
       { "label": "Project", "href": "/properties", "hasDropdown": true },
       { "label": "Blog", "href": "/blog", "hasDropdown": true }
@@ -640,7 +644,7 @@
         "Luxury Apartment Services",
         "Extra strong security Services"
       ],
-      "image": "https://images.unsplash.com/photo-1477959858617-67f85b80a75d?w=900&q=80",
+      "image": "https://images.unsplash.com/photo-1673978242109-841efc957adf?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "services": [
         {
           "icon": "project",
@@ -666,7 +670,14 @@
     },
     "marquee": {
       "items": ["TRUSTED IN YOUR SUCCESS", "FLAWLESS PROJECTS", "SMART CITY LIVING", "PREMIUM DEVELOPMENTS"],
-      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80"
+      "images": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&q=80",
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&q=80",
+        "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=400&q=80",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400&q=80",
+        "https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=400&q=80"
+      ]
     },
     "different": {
       "eyebrow": "WHAT MAKE US DIFFERENT",
@@ -849,7 +860,6 @@
       { "label": "About", "href": "/about", "hasDropdown": false },
       { "label": "Services", "href": "/services", "hasDropdown": true },
       { "label": "Projects", "href": "/properties", "hasDropdown": true },
-      { "label": "Pages", "href": "#", "hasDropdown": true },
       { "label": "Blog", "href": "/blog", "hasDropdown": true },
       { "label": "Contact", "href": "/contact", "hasDropdown": false }
     ],
@@ -862,7 +872,26 @@
       "title": "Using greatness to shape the future",
       "description": "We are a top 25 builder and developer fully invested in our customers' success and improving the communities we serve.",
       "backgroundImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80",
-      "slides": 3
+      "slides": [
+        {
+          "eyebrow": "REHOMES HOUSING DEVELOPMENT",
+          "title": "Using greatness to shape the future",
+          "description": "We are a top 25 builder and developer fully invested in our customers' success and improving the communities we serve.",
+          "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80"
+        },
+        {
+          "eyebrow": "PREMIUM LIVING SPACES",
+          "title": "Homes designed for modern living",
+          "description": "Discover thoughtfully crafted residences that blend comfort, style, and lasting value in thriving neighborhoods.",
+          "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80"
+        },
+        {
+          "eyebrow": "TRUSTED DEVELOPMENT",
+          "title": "Building communities that last",
+          "description": "From first sketch to final key handover, our team delivers developments people are proud to call home.",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80"
+        }
+      ]
     },
     "about": {
       "eyebrow": "ABOUT US —",
@@ -901,25 +930,37 @@
         {
           "title": "Real Estate Development",
           "description": "we are more than just real estate advisors we are long-term partners in your property",
-          "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=80",
+          "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
           "href": "/services"
         },
         {
           "title": "Construction Management",
           "description": "we are more than just real estate advisors we are long-term partners in your property",
-          "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&q=80",
+          "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
           "href": "/services"
         },
         {
           "title": "Architecture & Design",
           "description": "we are more than just real estate advisors we are long-term partners in your property",
-          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=80",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
           "href": "/services"
         },
         {
           "title": "Project Management",
           "description": "we are more than just real estate advisors we are long-term partners in your property",
-          "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700&q=80",
+          "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
+          "href": "/services"
+        },
+        {
+          "title": "Property Investment",
+          "description": "we are more than just real estate advisors we are long-term partners in your property",
+          "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80",
+          "href": "/services"
+        },
+        {
+          "title": "Interior Styling",
+          "description": "we are more than just real estate advisors we are long-term partners in your property",
+          "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80",
           "href": "/services"
         }
       ]
@@ -969,7 +1010,7 @@
       "eyebrow": "CORE FEATURES",
       "title": "A true collaborator in all facets of growth",
       "description": "we are more than just real estate advisors we are long term partners in your property journey. With decades of experience",
-      "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=1000&q=80",
+      "image": "https://images.unsplash.com/photo-1644123073553-e8452bba7458?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "stats": [
         { "value": "24+", "label": "offices worldwide" },
         { "value": "0.4k+", "label": "projects completed" },
@@ -1132,7 +1173,6 @@
     "navigation": [
       { "label": "Home", "href": "/", "hasDropdown": false },
       { "label": "Property", "href": "/properties", "hasDropdown": true },
-      { "label": "Pages", "href": "#", "hasDropdown": true },
       { "label": "Blog", "href": "/blog", "hasDropdown": false },
       { "label": "Contact", "href": "/contact", "hasDropdown": false }
     ],
@@ -1178,7 +1218,7 @@
         "title": "Garden Studio",
         "meta": "3 Night / 2 adults",
         "price": "From $450",
-        "image": "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=900&q=80"
+        "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900&q=80"
       },
       {
         "title": "Sunset Villa Room",
@@ -1221,7 +1261,7 @@
       "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80",
       "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80",
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
-      "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=800&q=80",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80",
       "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
       "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&q=80"
     ],
@@ -1230,7 +1270,7 @@
       "thumbnails": [
         "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=400&q=80",
         "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&q=80",
-        "https://images.unsplash.com/photo-1560448204-e02f11c3be61?w=400&q=80"
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=400&q=80"
       ],
       "videoPoster": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80",
       "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
@@ -1285,7 +1325,7 @@
         {
           "title": "Shopping Mall",
           "distance": "12 miles",
-          "image": "https://images.unsplash.com/photo-1519567241046-7f570a5a8e7a?w=700&q=80"
+          "image": "https://images.unsplash.com/photo-1580793241553-e9f1cce181af?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
         },
         {
           "title": "Temple",
@@ -1374,7 +1414,6 @@
       "about": "There are many variations passages but the alteration in some.",
       "quickLinks": [
         { "label": "Home", "href": "/" },
-        { "label": "Pages", "href": "#" },
         { "label": "About", "href": "/about" },
         { "label": "Shop", "href": "/properties" },
         { "label": "Contact", "href": "/contact" }
@@ -1389,6 +1428,275 @@
       "address": "16958 CA-58, Mojave, CA 93501 United States",
       "phone": "(123) 587 - 789 - 258",
       "watermark": "PROPERTY"
+    }
+  },
+  "haus": {
+    "brand": {
+      "name": "HAUS GROUP"
+    },
+    "navigation": [
+      { "label": "Properties", "href": "/properties", "hasDropdown": true },
+      { "label": "About", "href": "/about", "hasDropdown": false },
+      { "label": "Journal", "href": "/blog", "hasDropdown": false },
+      { "label": "Contact", "href": "/contact", "hasDropdown": false }
+    ],
+    "cta": {
+      "label": "Contact us",
+      "href": "/contact"
+    },
+    "hero": {
+      "title": "Find your perfect home",
+      "description": "Your perfect home is our priority, make it your priority as well.",
+      "primaryCta": { "label": "Talk to agent", "href": "/contact" },
+      "secondaryCta": { "label": "See all properties", "href": "/properties" },
+      "backgroundImage": "https://images.unsplash.com/photo-1492889971304-ac16ab4a4a5a?q=80&w=874&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "intro": {
+      "text": "Whether you're buying or renting, HAUS GROUP helps you find spaces that feel like home — with trusted guidance, clear advice, and properties chosen for how you actually live."
+    },
+    "categories": [
+      {
+        "label": "For Sale",
+        "href": "/properties",
+        "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=80"
+      },
+      {
+        "label": "For Rent",
+        "href": "/properties",
+        "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80"
+      }
+    ],
+    "whyChooseUs": {
+      "eyebrow": "Why choose us",
+      "items": [
+        {
+          "title": "Best properties in town",
+          "description": "Haus group offers top properties handpicked by our agents. Explore the best we have to offer and choose the most suitable property according to your needs."
+        },
+        {
+          "title": "Passion for the work",
+          "description": "We are nothing if not passionate! Real estate is our pride and joy. Let us use that passion to find you the perfect home you'll feel passionate about."
+        },
+        {
+          "title": "Top tier realtors",
+          "description": "Our realtors were chosen according to their skills and experience. They are the best in the market, so you can rest assured you are in good hands."
+        },
+        {
+          "title": "Personal dedication",
+          "description": "Every client gets focused attention from first viewing to closing. We stay involved so the process feels clear, calm, and entirely on your side."
+        }
+      ]
+    },
+    "solutions": {
+      "title": "We have solutions for you",
+      "backgroundImage": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1920&q=80",
+      "items": [
+        {
+          "eyebrow": "For sellers",
+          "title": "Valuation request",
+          "description": "Get a clear, market-informed estimate of your property's value from our local experts — then decide your next move with confidence.",
+          "buttonLabel": "Contact us",
+          "buttonHref": "/contact"
+        },
+        {
+          "eyebrow": "For landlords",
+          "title": "Rent your property",
+          "description": "List with us and reach qualified tenants while we handle viewings, paperwork, and day-to-day questions on your behalf.",
+          "buttonLabel": "Contact us",
+          "buttonHref": "/contact"
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "About us",
+      "text": "Founded in 2010, Haus group, an innovative real estate firm, operating under the permission of the Ministry of Economy, specializes in pairing dedicated agents with real estate clients to offer a unique experience.",
+      "buttonLabel": "About us",
+      "buttonHref": "/about",
+      "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80"
+    },
+    "featuredListings": {
+      "eyebrow": "Featured listings",
+      "title": "Properties handpicked for you",
+      "description": "Browse homes and apartments our agents recommend right now — updated weekly.",
+      "buttonLabel": "View all properties",
+      "buttonHref": "/properties"
+    },
+    "servicesSection": {
+      "eyebrow": "Our services",
+      "title": "Support at every step",
+      "description": "Whether you are buying, selling, or renting, we guide you with clear advice from first viewing to closing.",
+      "buttonLabel": "Explore services",
+      "buttonHref": "/services",
+      "items": [
+        {
+          "icon": "buy",
+          "title": "Buy a home",
+          "description": "Find verified listings, schedule viewings, and get expert help through offers and closing."
+        },
+        {
+          "icon": "sell",
+          "title": "Sell your property",
+          "description": "Market your home to qualified buyers with professional staging advice and pricing strategy."
+        },
+        {
+          "icon": "rent",
+          "title": "Rent & lease",
+          "description": "Discover flexible rentals and landlord services that match your lifestyle and budget."
+        },
+        {
+          "icon": "manage",
+          "title": "Property management",
+          "description": "We handle tenants, maintenance, and paperwork so your investment stays stress-free."
+        }
+      ]
+    },
+    "stats": [
+      { "value": "250+", "label": "Properties listed" },
+      { "value": "15+", "label": "Years experience" },
+      { "value": "54+", "label": "Expert agents" },
+      { "value": "2k+", "label": "Happy clients" }
+    ],
+    "teamSection": {
+      "eyebrow": "Meet our agents",
+      "title": "People who know the market",
+      "description": "Dedicated specialists ready to help you buy, sell, or rent with confidence."
+    },
+    "ctaBand": {
+      "title": "Ready to take the next step?",
+      "description": "Book a free consultation with our team — no obligation, just clear guidance on your property goals.",
+      "primaryCta": { "label": "Talk to an agent", "href": "/contact" },
+      "secondaryCta": { "label": "Browse listings", "href": "/properties" },
+      "backgroundImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80"
+    },
+    "partners": [
+      { "name": "ColorTauch" },
+      { "name": "aibrnb" },
+      { "name": "Boonking.com" },
+      { "name": "Tamboor" }
+    ],
+    "testimonial": {
+      "title": "What People Say About Us",
+      "quote": "Using Haus group to find my dream home turned out to be the best decision I ever made. There's no other real estate agency in this region that was able to tend to my every need.",
+      "author": "Anna G."
+    },
+    "journal": {
+      "title": "Journal",
+      "items": [
+        {
+          "title": "How to pack your stuff",
+          "excerpt": "A practical guide to sorting, labeling, and moving without losing the things that make a house feel like home.",
+          "href": "/blog",
+          "image": "https://plus.unsplash.com/premium_photo-1675019262990-a4142cfd2432?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "title": "Features that buyers have come to expect",
+          "excerpt": "From natural light to flexible work space, here is what today's buyers look for before they make an offer.",
+          "href": "/blog",
+          "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80"
+        }
+      ]
+    },
+    "footer": {
+      "officeTitle": "Office",
+      "addressLines": ["Street Name,", "Zip Code, Country"],
+      "phone": "555-555-5555",
+      "emailTitle": "Email us",
+      "email": "mymail@mailservice.com",
+      "newsletterTitle": "Subscribe to our newsletter",
+      "emailPlaceholder": "Enter email address",
+      "privacyLabel": "By checking this box, you agree to our Privacy Policy and consent to the use of your information.",
+      "subscribeLabel": "Subscribe",
+      "copyright": "© 2024 All Rights Reserved | HAUS GROUP"
+    }
+  },
+  "drimhome": {
+    "brand": {
+      "name": "DrimHome"
+    },
+    "navigation": [
+      { "label": "Home", "href": "/" },
+      { "label": "About Us", "href": "/about" },
+      { "label": "Properties", "href": "/properties" },
+      { "label": "Pricing Plan", "href": "/services" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "cta": {
+      "label": "Get Started",
+      "href": "/contact"
+    },
+    "hero": {
+      "title": "Journey to your dream home",
+      "description": "Find the perfect property with confidence. We help you discover, buy, sell, and rent homes that match your lifestyle and budget — all in one trusted platform.",
+      "buttonLabel": "Book Now",
+      "buttonHref": "/contact",
+      "backgroundImage": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1920&q=80",
+      "search": {
+        "locationLabel": "Select your location",
+        "locations": ["New York", "Los Angeles", "Chicago", "Miami", "Austin"],
+        "typeLabel": "Select property type",
+        "types": ["Apartment", "House", "Villa", "Condo", "Townhouse"],
+        "priceLabel": "Price Range",
+        "buttonLabel": "Search Property"
+      }
+    },
+    "advisor": {
+      "title": "Your Trusted Real Estate Advisor",
+      "description": "From first viewing to final keys, we guide every step with clear advice and curated listings.",
+      "items": [
+        {
+          "title": "Buy Properties",
+          "description": "Explore verified homes and get expert support through offers, inspections, and closing.",
+          "href": "/properties"
+        },
+        {
+          "title": "Sell Properties",
+          "description": "List with confidence. We position your property to reach serious buyers quickly.",
+          "href": "/contact"
+        },
+        {
+          "title": "Rent Properties",
+          "description": "Find flexible rentals that fit your lifestyle, budget, and preferred neighborhoods.",
+          "href": "/properties"
+        }
+      ]
+    },
+    "showcase": {
+      "title": "Your Trusted Real Estate Advisor",
+      "description": "Handpicked spaces that balance comfort, design, and everyday living.",
+      "items": [
+        {
+          "number": "01",
+          "caption": "Stylish, functional spaces crafted for everyday comfort and elegance.",
+          "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80"
+        },
+        {
+          "number": "02",
+          "caption": "Premium villas with modern architecture and private outdoor spaces.",
+          "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80"
+        },
+        {
+          "number": "03",
+          "caption": "Bright interiors designed for gathering, working, and unwinding at home.",
+          "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80"
+        },
+        {
+          "number": "04",
+          "caption": "City residences with clean lines, open plans, and thoughtful finishes.",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80"
+        }
+      ]
+    },
+    "footer": {
+      "about": "DrimHome helps you buy, sell, and rent with clarity — modern listings and trusted local guidance.",
+      "links": [
+        { "label": "About", "href": "/about" },
+        { "label": "Properties", "href": "/properties" },
+        { "label": "Services", "href": "/services" },
+        { "label": "Contact", "href": "/contact" }
+      ],
+      "email": "hello@drimhome.com",
+      "phone": "+1 (555) 014-2200",
+      "copyright": "© 2024 DrimHome. All rights reserved."
     }
   }
 }

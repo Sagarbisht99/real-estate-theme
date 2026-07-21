@@ -1,22 +1,22 @@
 "use client";
 
 import { FaHome, FaHouseUser, FaUsers, FaGlobe } from "react-icons/fa";
-import { Stagger, StaggerItem, WriteFromX, Typewriter } from "../motion";
+import { WriteFromX, Typewriter, FadeUp } from "../motion";
 import type { SiteData } from "@/lib/types";
 
 const icons: Record<string, React.ReactNode> = {
-  market: <FaHome className="text-3xl" />,
-  support: <FaUsers className="text-3xl" />,
-  network: <FaGlobe className="text-3xl" />,
+  market: <FaHome className="text-2xl" />,
+  support: <FaUsers className="text-2xl" />,
+  network: <FaGlobe className="text-2xl" />,
 };
 
 export default function Different({ data }: { data: SiteData }) {
   const { different } = data.inicio;
 
   return (
-    <section className="bg-[#f8f7f0] px-4 py-20">
-      <div className="mx-auto max-w-7xl">
-        <div className="mx-auto mb-12 max-w-3xl text-center">
+    <section className="bg-[#f3f1e8] py-12 sm:py-16 md:py-20">
+      <div className="mb-6 px-4 text-center sm:mb-8 md:mb-10 md:px-6">
+        <div className="mx-auto max-w-3xl">
           <Typewriter
             as="p"
             text={different.eyebrow}
@@ -27,28 +27,24 @@ export default function Different({ data }: { data: SiteData }) {
             as="h2"
             text={different.title}
             mode="word"
-            delay={0.3}
-            className="text-3xl font-extrabold md:text-4xl"
+            delay={0.2}
+            className="mx-auto text-2xl font-extrabold sm:text-3xl md:text-4xl lg:text-5xl"
           />
         </div>
+      </div>
 
-        <Stagger className="grid gap-6 md:grid-cols-3">
-          {different.items.map((item, i) => (
-            <StaggerItem key={item.title}>
-              <article
-                className={`rounded-2xl p-8 transition duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg ${
-                  i === 2 ? "bg-white shadow-md" : "bg-transparent"
-                }`}
-              >
-                <div className="mb-5 text-[#e35e25]">
-                  {icons[item.icon] ?? <FaHouseUser className="text-3xl" />}
-                </div>
-                <h3 className="text-xl font-bold">{item.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-black/55">{item.description}</p>
-              </article>
-            </StaggerItem>
-          ))}
-        </Stagger>
+      <div className="mx-auto flex max-w-7xl flex-col items-center gap-4 px-4 sm:flex-row sm:flex-wrap sm:justify-center md:gap-5 md:px-6">
+        {different.items.map((item, i) => (
+          <FadeUp key={item.title} delay={i * 0.06} className="w-full max-w-[360px] sm:w-[280px] md:w-[320px]">
+            <article className="flex h-full flex-col rounded-2xl bg-white p-6 shadow-sm sm:p-7">
+              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#e35e25]/10 text-[#e35e25]">
+                {icons[item.icon] ?? <FaHouseUser className="text-2xl" />}
+              </div>
+              <h3 className="text-xl font-bold">{item.title}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-black/55">{item.description}</p>
+            </article>
+          </FadeUp>
+        ))}
       </div>
     </section>
   );

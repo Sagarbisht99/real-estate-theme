@@ -11,6 +11,10 @@
   --renvia-red: #ff4d30;
   --homeify-bg: #0b161e;
   --homeify-lime: #ceff05;
+  --haus-cream: #faf8f4;
+  --haus-sand: #f3efe8;
+  --haus-ink: #141414;
+  --haus-accent: #c44536;
 }
 
 @theme inline {
@@ -49,11 +53,13 @@ body {
 }
 
 .theme-t3 {
-  --font-sans: var(--font-t3), ui-serif, Georgia, serif;
-  --font-serif: var(--font-t3), ui-serif, Georgia, serif;
+  --font-sans: var(--font-t3), ui-serif, "Bodoni MT", Didot, serif;
+  --font-serif: var(--font-t3), ui-serif, "Bodoni MT", Didot, serif;
   --font-dm-sans: var(--font-t3);
   --font-lora: var(--font-t3);
-  font-family: var(--font-t3), Georgia, serif;
+  font-family: var(--font-t3), "Bodoni MT", Didot, serif;
+  font-feature-settings: "liga" 1, "kern" 1;
+  letter-spacing: 0.01em;
 }
 
 .theme-t4 {
@@ -72,6 +78,22 @@ body {
   font-family: var(--font-t5), system-ui, sans-serif;
 }
 
+.theme-t6 {
+  --font-sans: var(--font-t6), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-t6), ui-sans-serif, system-ui, sans-serif;
+  --font-dm-sans: var(--font-t6);
+  --font-lora: var(--font-t6);
+  font-family: var(--font-t6), system-ui, sans-serif;
+}
+
+.theme-t7 {
+  --font-sans: var(--font-t7), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-t7), ui-sans-serif, system-ui, sans-serif;
+  --font-dm-sans: var(--font-t7);
+  --font-lora: var(--font-t7);
+  font-family: var(--font-t7), system-ui, sans-serif;
+}
+
 .theme-t1 .font-sans,
 .theme-t1 .font-serif,
 .theme-t2 .font-sans,
@@ -81,12 +103,22 @@ body {
 .theme-t4 .font-sans,
 .theme-t4 .font-serif,
 .theme-t5 .font-sans,
-.theme-t5 .font-serif {
+.theme-t5 .font-serif,
+.theme-t6 .font-sans,
+.theme-t6 .font-serif,
+.theme-t7 .font-sans,
+.theme-t7 .font-serif {
   font-family: inherit;
 }
 
 html {
-  scroll-behavior: smooth;
+  /* Lenis owns smooth scrolling — keep native jump for reduced-motion fallback */
+  scroll-behavior: auto;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
 }
 
 @keyframes inicio-marquee {
@@ -96,6 +128,19 @@ html {
   to {
     transform: translateX(-50%);
   }
+}
+
+@keyframes partners-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.partners-marquee {
+  animation: partners-marquee 28s linear infinite;
 }
 
 @keyframes inicio-float {
@@ -189,6 +234,7 @@ html {
   }
 
   .inicio-marquee,
+  .partners-marquee,
   .inicio-float,
   .inicio-pulse-ring,
   .inicio-mask-text,

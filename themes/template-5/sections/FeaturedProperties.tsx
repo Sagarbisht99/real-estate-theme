@@ -3,80 +3,83 @@
 import { useState } from "react";
 import Image from "next/image";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
-import { FadeUp, WriteFromX } from "@/themes/template-5/motion";
+import { FadeUp } from "@/themes/template-5/motion";
 import type { SiteData } from "@/lib/types";
 
 export default function FeaturedProperties({ data }: { data: SiteData }) {
   const items = data.homeify.featuredProperties;
-  const [active, setActive] = useState(1);
+  const [active, setActive] = useState(0);
+  const item = items[active];
 
   const prev = () => setActive((i) => (i === 0 ? items.length - 1 : i - 1));
   const next = () => setActive((i) => (i === items.length - 1 ? 0 : i + 1));
 
-  const visible = [-1, 0, 1].map((offset) => {
-    const idx = (active + offset + items.length) % items.length;
-    return { ...items[idx], idx, offset };
-  });
+  if (!item) return null;
 
   return (
-    <section className="bg-[#0b161e] px-4 py-16 md:px-6">
-      <div className="relative mx-auto max-w-6xl">
-        <div className="grid items-end gap-4 md:grid-cols-3">
-          {visible.map((item) => {
-            const isCenter = item.offset === 0;
-            return (
-              <FadeUp key={`${item.title}-${item.idx}`} className={isCenter ? "z-10" : "opacity-80"}>
-                <article className={`overflow-hidden ${isCenter ? "scale-100" : "scale-95"}`}>
-                  <div className="relative aspect-[3/4]">
-                    <Image src={item.image} alt={item.title} fill className="object-cover" sizes="33vw" />
-                    {isCenter && (
-                      <span className="absolute right-3 top-3 rounded bg-white px-3 py-1 text-xs font-bold text-[#0b161e]">
-                        {item.price}
-                      </span>
-                    )}
-                  </div>
-                  {isCenter && (
-                    <div className="flex items-center justify-between gap-3 bg-[#122532] px-4 py-4">
-                      <div>
-                        <p className="text-xs text-white/60">{item.meta}</p>
-                        <WriteFromX
-                          as="h3"
-                          text={item.title}
-                          mode="word"
-                          className="mt-1 font-serif text-xl text-white"
-                        />
-                      </div>
-                      <button
-                        type="button"
-                        className="flex h-11 w-11 items-center justify-center bg-[#ceff05] text-[#0b161e]"
-                        aria-label="View property"
-                      >
-                        <FaArrowRight />
-                      </button>
-                    </div>
-                  )}
-                </article>
-              </FadeUp>
-            );
-          })}
-        </div>
+    <section className="bg-[#081218] px-4 py-16 md:px-6 md:py-20">
+      <div className="mx-auto max-w-7xl">
+        <FadeUp>
+          <div className="relative overflow-hidden rounded-2xl">
+            <div className="relative aspect-[16/11] md:aspect-[21/9]">
+              <Image
+                key={item.image}
+                src={item.image}
+                alt={item.title}
+                fill
+                className="object-cover"
+                sizes="100vw"
+                priority
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#0b161e]/90 via-[#0b161e]/40 to-transparent" />
+            </div>
 
-        <button
-          type="button"
-          onClick={prev}
-          className="absolute left-0 top-1/3 z-20 hidden h-12 w-12 -translate-x-1/2 items-center justify-center rounded-full bg-white text-[#0b161e] md:flex"
-          aria-label="Previous"
-        >
-          <FaArrowLeft />
-        </button>
-        <button
-          type="button"
-          onClick={next}
-          className="absolute right-0 top-1/3 z-20 hidden h-12 w-12 translate-x-1/2 items-center justify-center rounded-full bg-white text-[#0b161e] md:flex"
-          aria-label="Next"
-        >
-          <FaArrowRight />
-        </button>
+            <div className="absolute inset-0 flex flex-col justify-end p-6 md:p-10 lg:p-14">
+              <p className="text-4xl font-bold tracking-tight text-[#ceff05] md:text-6xl lg:text-7xl">
+                {item.price}
+              </p>
+              <h3 className="mt-3 text-2xl font-bold text-white md:text-4xl">{item.title}</h3>
+              <p className="mt-2 text-sm text-white/65 md:text-base">{item.meta}</p>
+
+              <div className="mt-8 flex items-center gap-3">
+                <button
+                  type="button"
+                  onClick={prev}
+                  className="flex h-11 w-11 items-center justify-center rounded-full border border-white/30 text-white transition hover:border-[#ceff05] hover:text-[#ceff05]"
+                  aria-label="Previous"
+                >
+                  <FaArrowLeft className="text-sm" />
+                </button>
+                <button
+                  type="button"
+                  onClick={next}
+                  className="flex h-11 w-11 items-center justify-center rounded-full bg-[#ceff05] text-[#0b161e] transition hover:bg-[#b8e600]"
+                  aria-label="Next"
+                >
+                  <FaArrowRight className="text-sm" />
+                </button>
+                <span className="ml-2 text-sm text-white/50">
+                  {String(active + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")}
+                </span>
+              </div>
+            </div>
+          </div>
+        </FadeUp>
+
+        <div className="mt-4 flex gap-2 overflow-x-auto" style={{ scrollbarWidth: "none" }}>
+          {items.map((thumb, i) => (
+            <button
+              key={thumb.title}
+              type="button"
+              onClick={() => setActive(i)}
+              className={`relative h-16 w-24 shrink-0 overflow-hidden rounded-lg border-2 transition md:h-20 md:w-28 ${
+                i === active ? "border-[#ceff05]" : "border-transparent opacity-60 hover:opacity-100"
+              }`}
+            >
+              <Image src={thumb.image} alt="" fill className="object-cover" sizes="112px" />
+            </button>
+          ))}
+        </div>
       </div>
     </section>
   );

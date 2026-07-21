@@ -26,6 +26,8 @@ export default function ErrorContent({
     "template-3": "bg-[#0a0a0a]",
     "template-4": "bg-white",
     "template-5": "bg-[#0b161e]",
+    "template-6": "bg-[#faf8f4]",
+    "template-7": "bg-white",
   }[theme];
 
   return (
@@ -36,12 +38,23 @@ export default function ErrorContent({
     >
       <div className="max-w-lg text-center">
         <p className={`font-serif text-7xl font-bold md:text-8xl ${ui.accent}`}>{info.code}</p>
-        <h1 className={`mt-4 text-3xl font-bold md:text-4xl ${ui.title}`}>{info.title}</h1>
+        <h1
+          className={`mt-4 text-3xl font-bold md:text-4xl ${ui.title} ${
+            theme === "template-3" ? "font-serif tracking-tight" : ""
+          }`}
+        >
+          {info.title}
+        </h1>
+        {theme === "template-3" && <span className="mx-auto mt-6 block h-px w-16 bg-[#c9a227]" />}
         <p className={`mt-4 text-sm leading-relaxed md:text-base ${ui.muted}`}>{info.description}</p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <Link
             href={withTheme("/", theme)}
-            className={`inline-flex px-6 py-3 text-sm font-semibold transition ${ui.btn}`}
+            className={`inline-flex px-6 py-3 text-sm font-semibold transition ${
+              theme === "template-3"
+                ? "border border-[#c9a227] bg-[#c9a227] uppercase tracking-widest text-black hover:bg-[#dbb42f]"
+                : ui.btn
+            }`}
           >
             {info.cta}
           </Link>

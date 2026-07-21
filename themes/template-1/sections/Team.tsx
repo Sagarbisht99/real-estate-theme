@@ -40,6 +40,25 @@ export default function Team({ data }: { data: SiteData }) {
         </div>
 
         <div className="relative">
+          <div className="mb-4 flex justify-end gap-2 md:hidden">
+            <button
+              type="button"
+              onClick={() => scroll(-1)}
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-slate-800 shadow"
+              aria-label="Previous"
+            >
+              <FaChevronLeft />
+            </button>
+            <button
+              type="button"
+              onClick={() => scroll(1)}
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-slate-800 shadow"
+              aria-label="Next"
+            >
+              <FaChevronRight />
+            </button>
+          </div>
+
           <button
             type="button"
             onClick={() => scroll(-1)}
@@ -59,13 +78,13 @@ export default function Team({ data }: { data: SiteData }) {
 
           <div
             ref={scroller}
-            className="flex gap-6 overflow-x-auto pb-2"
-            style={{ scrollbarWidth: "none" }}
+            data-lenis-prevent
+            className="flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain pb-2 touch-pan-x sm:gap-6 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             {team.items.map((agent) => (
               <article
                 key={agent.id}
-                className="w-80 shrink-0 rounded-xl bg-white p-6 text-center shadow-lg md:w-[300px]"
+                className="w-[85vw] max-w-[300px] shrink-0 snap-start rounded-xl bg-white p-5 text-center shadow-lg sm:w-80 sm:p-6 md:w-[300px]"
               >
                 <div className="mb-4 flex justify-between">
                   <span className="rounded bg-red-600 px-2.5 py-1 text-xs font-semibold text-white">

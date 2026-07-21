@@ -8,9 +8,9 @@ export default function Awards({ data }: { data: SiteData }) {
   const { awards } = data.inicio;
 
   return (
-    <section className="bg-[#f8f7f0] px-4 py-20">
+    <section className="bg-[#f8f7f0] px-4 py-12 sm:py-16 md:py-20">
       <div className="mx-auto max-w-7xl">
-        <div className="mx-auto mb-12 max-w-2xl text-center">
+        <div className="mx-auto mb-8 max-w-2xl text-center sm:mb-12">
           <Typewriter
             as="p"
             text={awards.eyebrow}
@@ -22,14 +22,14 @@ export default function Awards({ data }: { data: SiteData }) {
             text={awards.title}
             mode="word"
             delay={0.25}
-            className="text-3xl font-extrabold md:text-4xl"
+            className="text-2xl font-extrabold sm:text-3xl md:text-4xl"
           />
         </div>
 
-        <Stagger className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <Stagger className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
           {awards.items.map((item) => (
             <StaggerItem key={item.number}>
-              <article className="relative rounded-2xl bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+              <article className="relative rounded-2xl bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-6">
                 <FaAward className="mb-6 text-4xl text-[#1a1612]" />
                 <span className="absolute right-5 top-5 text-3xl font-bold text-black/10">
                   {item.number}

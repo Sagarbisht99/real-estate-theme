@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import { FaHome, FaBuilding, FaCity, FaHotel, FaUserTie, FaKey, FaHandshake } from "react-icons/fa";
 import type { ReactNode } from "react";
 import type { SiteData, ThemeId } from "@/lib/types";
@@ -23,6 +26,115 @@ export default function ServicesContent({
 }) {
   const page = data.pages.servicesPage;
   const ui = getThemeUI(theme);
+  const allItems = [...data.services.items, ...data.whyChooseUs.items];
+  const [open, setOpen] = useState(0);
+
+  if (theme === "template-6") {
+    return (
+      <div className="bg-[#faf8f4]">
+        <div className="mx-auto max-w-7xl px-4 py-10 md:px-6 md:py-16">
+          <p className="mx-auto max-w-2xl text-center text-sm leading-relaxed text-[#141414]/65 md:text-base">
+            {page.description}
+          </p>
+
+          <div className="mt-8 grid gap-5 sm:mt-10 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
+            {data.services.items.map((item) => (
+              <article
+                key={item.title}
+                className="rounded-2xl border border-[#141414]/10 bg-white p-6"
+              >
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full border border-[#c44536]/45 text-[#c44536]">
+                  {iconMap[item.icon] ?? <FaHome />}
+                </div>
+                <h2 className="text-base font-bold text-[#141414]">{item.title}</h2>
+                <p className="mt-2 text-sm leading-relaxed text-[#141414]/60">{item.description}</p>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-14">
+            <h2 className="text-center text-xl font-bold text-[#141414] sm:text-2xl md:text-3xl">Why work with us</h2>
+            <div className="mt-6 overflow-hidden rounded-2xl border border-[#141414]/10 bg-white sm:mt-8">
+              {allItems.slice(4).map((item, i) => {
+                const isOpen = open === i;
+                return (
+                  <div key={`${item.title}-${i}`} className="border-b border-[#141414]/10 last:border-b-0">
+                    <button
+                      type="button"
+                      onClick={() => setOpen(isOpen ? -1 : i)}
+                      className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5"
+                    >
+                      <span className="text-sm font-bold text-[#141414] sm:text-base">{item.title}</span>
+                      <span className="shrink-0 text-lg text-[#c44536]">{isOpen ? "−" : "+"}</span>
+                    </button>
+                    <div
+                      className={`overflow-hidden transition-all duration-300 ${
+                        isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+                      }`}
+                    >
+                      <p className="px-5 pb-4 text-sm leading-relaxed text-[#141414]/60 sm:px-6 sm:pb-5">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (theme === "template-3") {
+    return (
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:py-14 md:px-6 md:py-20">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
+          <div>
+            <p className="text-[10px] uppercase tracking-[0.25em] text-[#c9a227] sm:text-xs sm:tracking-[0.3em]">
+              Services
+            </p>
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-zinc-400 sm:mt-5 md:text-base">
+              {page.description}
+            </p>
+          </div>
+
+          <div>
+            {allItems.map((item, i) => {
+              const isOpen = open === i;
+              return (
+                <div key={`${item.title}-${i}`} className="border-t border-[#c9a227]/35">
+                  <button
+                    type="button"
+                    onClick={() => setOpen(isOpen ? -1 : i)}
+                    className="flex w-full items-start justify-between gap-3 py-5 text-left sm:items-baseline sm:gap-4 sm:py-6"
+                  >
+                    <span className="flex min-w-0 items-baseline gap-3 sm:gap-4">
+                      <span className="shrink-0 font-serif text-xs text-[#c9a227]/60 sm:text-sm">
+                        {String(i + 1).padStart(2, "0")}
+                      </span>
+                      <span className="font-serif text-lg text-white sm:text-xl md:text-2xl">{item.title}</span>
+                    </span>
+                    <span className="shrink-0 pt-0.5 text-lg text-[#c9a227] sm:pt-0">{isOpen ? "−" : "+"}</span>
+                  </button>
+                  <div
+                    className={`overflow-hidden transition-all duration-300 ${
+                      isOpen ? "max-h-48 pb-5 opacity-100 sm:max-h-40 sm:pb-6" : "max-h-0 opacity-0"
+                    }`}
+                  >
+                    <p className="max-w-lg pl-8 text-sm leading-relaxed text-zinc-500 sm:pl-10 md:pl-12">
+                      {item.description}
+                    </p>
+                  </div>
+                </div>
+              );
+            })}
+            <div className="border-t border-[#c9a227]/35" />
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className={ui.page}>

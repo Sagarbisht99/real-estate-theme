@@ -19,8 +19,8 @@ export default function RecentProjects({ data }: { data: SiteData }) {
   const [active, setActive] = useState(0);
 
   return (
-    <section className="bg-[#f3f1e8] px-4 py-20">
-      <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2">
+    <section className="bg-[#f3f1e8] px-4 py-12 sm:py-16 md:py-20">
+      <div className="mx-auto grid max-w-7xl gap-8 sm:gap-12 lg:grid-cols-2">
         <FadeUp>
           <p className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#e35e25]">
             <FaHome /> {recentProjects.eyebrow}
@@ -29,7 +29,7 @@ export default function RecentProjects({ data }: { data: SiteData }) {
             as="h2"
             text={recentProjects.title}
             mode="word"
-            className="text-3xl font-extrabold leading-tight md:text-4xl"
+            className="text-2xl font-extrabold leading-tight sm:text-3xl md:text-4xl"
           />
           <Typewriter
             as="p"
@@ -68,15 +68,15 @@ export default function RecentProjects({ data }: { data: SiteData }) {
                 <button
                   type="button"
                   onClick={() => setActive(i)}
-                  className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
+                  className="flex w-full items-center justify-between gap-3 px-4 py-3.5 text-left sm:gap-4 sm:px-5 sm:py-4"
                 >
-                  <div>
-                    <p className="text-xs font-bold uppercase tracking-wide text-[#e35e25]">
+                  <div className="min-w-0">
+                    <p className="text-[10px] font-bold uppercase tracking-wide text-[#e35e25] sm:text-xs">
                       {project.location}
                     </p>
-                    <h3 className="mt-1 text-lg font-bold">{project.title}</h3>
+                    <h3 className="mt-1 text-base font-bold sm:text-lg">{project.title}</h3>
                   </div>
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#e35e25] text-white">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#e35e25] text-sm text-white sm:h-10 sm:w-10">
                     {open ? <FaChevronDown /> : <FaArrowRight />}
                   </span>
                 </button>
@@ -89,7 +89,7 @@ export default function RecentProjects({ data }: { data: SiteData }) {
                       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
                       className="overflow-hidden"
                     >
-                      <div className="relative mx-5 mb-5 aspect-[16/9] overflow-hidden rounded-xl">
+                      <div className="relative mx-4 mb-4 aspect-[16/9] overflow-hidden rounded-xl sm:mx-5 sm:mb-5">
                         <Image
                           src={project.image}
                           alt={project.title}

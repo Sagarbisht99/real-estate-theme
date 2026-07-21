@@ -22,8 +22,8 @@ export default function ContactBand({ data }: { data: SiteData }) {
   ];
 
   return (
-    <section id="contact" className="bg-[#f3f1e8] px-4 py-20">
-      <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2">
+    <section id="contact" className="bg-[#f3f1e8] px-4 py-12 sm:py-16 md:py-20">
+      <div className="mx-auto grid max-w-7xl gap-8 sm:gap-10 lg:grid-cols-2">
         <FadeUp>
           <p className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#e35e25]">
             <FaHome /> {contact.eyebrow}
@@ -32,7 +32,7 @@ export default function ContactBand({ data }: { data: SiteData }) {
             as="h2"
             text={contact.title}
             mode="word"
-            className="text-3xl font-extrabold leading-tight md:text-4xl"
+            className="text-2xl font-extrabold leading-tight sm:text-3xl md:text-4xl"
           />
           <Typewriter
             as="p"
@@ -41,20 +41,13 @@ export default function ContactBand({ data }: { data: SiteData }) {
             delay={0.45}
             className="mt-4 text-sm leading-relaxed text-black/55"
           />
-          <div className="mt-8 space-y-4 border-t border-black/10 pt-8">
+          <div className="mt-6 space-y-3 border-t border-black/10 pt-6 sm:mt-8 sm:space-y-4 sm:pt-8">
             {info.map((item) => (
-              <div key={item.value} className="flex items-center gap-4">
-                <span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#e35e25] text-white">
+              <div key={item.value} className="flex items-start gap-3 sm:items-center sm:gap-4">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#e35e25] text-white sm:h-11 sm:w-11">
                   {item.icon}
                 </span>
-                <Typewriter
-                  as="span"
-                  text={item.value}
-                  speed={18}
-                  delay={0.2}
-                  cursor={false}
-                  className="text-sm font-medium"
-                />
+                <span className="break-words text-sm font-medium leading-relaxed">{item.value}</span>
               </div>
             ))}
           </div>
@@ -63,7 +56,7 @@ export default function ContactBand({ data }: { data: SiteData }) {
         <FadeUp delay={0.1}>
           <form
             onSubmit={(e) => e.preventDefault()}
-            className="rounded-2xl bg-white p-6 shadow-lg md:p-8"
+            className="rounded-2xl bg-white p-5 shadow-lg sm:p-6 md:p-8"
           >
             <h3 className="text-xl font-bold">{contact.formTitle}</h3>
             <p className="mt-2 text-sm text-black/50">{contact.formSubtitle}</p>

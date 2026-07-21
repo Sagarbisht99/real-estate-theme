@@ -20,7 +20,7 @@ export default function Footer({ data }: { data: SiteData }) {
         IN
       </div>
 
-      <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-16 md:grid-cols-2 lg:grid-cols-4">
+      <div className="relative mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:gap-10 sm:py-16 md:grid-cols-2 lg:grid-cols-4">
         <div>
           <div className="mb-4 flex items-center gap-2">
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#e35e25]">
@@ -31,7 +31,7 @@ export default function Footer({ data }: { data: SiteData }) {
           <p className="text-sm leading-relaxed text-white/60">{f.newsletterText}</p>
           <form
             onSubmit={(e) => e.preventDefault()}
-            className="mt-5 flex overflow-hidden rounded-lg bg-white"
+            className="mt-5 flex flex-col overflow-hidden rounded-lg bg-white sm:flex-row"
           >
             <input
               type="email"
@@ -40,7 +40,7 @@ export default function Footer({ data }: { data: SiteData }) {
             />
             <button
               type="submit"
-              className="bg-[#e35e25] px-4 text-white transition hover:bg-[#c94f1c]"
+              className="bg-[#e35e25] px-4 py-3 text-white transition hover:bg-[#c94f1c] sm:py-0"
               aria-label="Subscribe"
             >
               <FaPaperPlane />
