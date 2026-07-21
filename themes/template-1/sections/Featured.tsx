@@ -85,7 +85,6 @@ export default function Featured({ data }: { data: SiteData }) {
       >
         <div
           ref={scrollerRef}
-          data-lenis-prevent
           onTouchStart={() => setPaused(true)}
           onTouchEnd={() => setPaused(false)}
           className="flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain px-[12vw] pb-2 [-ms-overflow-style:none] [scrollbar-width:none] touch-pan-x sm:gap-4 sm:px-6 md:gap-5 [&::-webkit-scrollbar]:hidden"

@@ -57,7 +57,6 @@ export default function SelectedProjects({ data }: { data: SiteData }) {
 
         {/* Mobile horizontal scroll / desktop 2-col grid */}
         <div
-          data-lenis-prevent
           className="mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain pb-4 touch-pan-x sm:mt-12 sm:gap-6 md:grid md:grid-cols-2 md:overflow-visible md:pb-0 lg:gap-7 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {items.map((project, i) => (

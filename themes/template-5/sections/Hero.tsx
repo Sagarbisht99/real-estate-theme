@@ -38,7 +38,7 @@ export default function Hero({ data }: { data: SiteData }) {
         transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
       />
 
-      <div className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-8 px-4 pb-14 pt-24 sm:gap-12 sm:pb-16 sm:pt-28 md:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:pb-20">
+      <div className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-8 px-4 pb-12 pt-20 sm:gap-12 sm:pb-14 sm:pt-24 md:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:pb-16">
         <div>
           <FadeUp className="inline-flex">
             <span className="rounded-full border border-white/15 bg-white/6 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.28em] text-white/80 backdrop-blur-md">

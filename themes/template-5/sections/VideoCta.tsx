@@ -9,11 +9,11 @@ export default function VideoCta({ data }: { data: SiteData }) {
   const { videoCta } = data.homeify;
 
   return (
-    <section className="relative min-h-[70vh] overflow-hidden">
+    <section className="relative min-h-[50vh] overflow-hidden">
       <Image src={videoCta.backgroundImage} alt="" fill className="object-cover" sizes="100vw" />
       <div className="absolute inset-0 bg-[#0b161e]/55" />
 
-      <div className="relative mx-auto flex min-h-[70vh] max-w-4xl flex-col items-center justify-center px-4 text-center">
+      <div className="relative mx-auto flex min-h-[50vh] max-w-4xl flex-col items-center justify-center px-4 text-center">
         <FadeUp>
           <a
             href={videoCta.videoUrl}

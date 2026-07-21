@@ -44,7 +44,6 @@ export default function Hero({ data }: { data: SiteData }) {
         <RevealUp delay={0.2} className="mt-10 w-full translate-y-0 sm:mt-12 md:mt-16">
           <div className="rounded-t-2xl bg-white p-3 shadow-2xl sm:p-4 md:p-5">
             <div
-              data-lenis-prevent
               className="mb-3 flex gap-1 overflow-x-auto border-b border-slate-100 pb-3 [-ms-overflow-style:none] [scrollbar-width:none] touch-pan-x [&::-webkit-scrollbar]:hidden sm:mb-4"
             >
               {hero.tabs.map((tab, i) => (

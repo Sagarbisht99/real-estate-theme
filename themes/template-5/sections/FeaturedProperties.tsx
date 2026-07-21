@@ -17,7 +17,7 @@ export default function FeaturedProperties({ data }: { data: SiteData }) {
   if (!item) return null;
 
   return (
-    <section className="bg-[#081218] px-4 py-16 md:px-6 md:py-20">
+    <section className="bg-[#081218] px-4 py-12 md:px-6 md:py-16">
       <div className="mx-auto max-w-7xl">
         <FadeUp>
           <div className="relative overflow-hidden rounded-2xl">
